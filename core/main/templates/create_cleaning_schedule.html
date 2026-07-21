@@ -1,0 +1,11 @@
+{{ gettext('На') }} {{ date }} {{ gettext('в боте') }} @{{ bot_name }} {% if not has_scheduled_cleanings %}{{ gettext('отсутствуют запланированные чистки. Чтобы посмотреть другие даты воспользуйтесь кнопками ниже.') }}{% else %}{{ gettext('запланировано') }} <b>{{ count_scheduled_cleanings }} {% if count_scheduled_cleanings == 1 %}{{ gettext('чистка') }}{% elif count_scheduled_cleanings <= 4 %}{{ gettext('чистки') }}{% else %}{{ gettext('чисток') }}{% endif %}</b>.
+
+<b>{{ times }}</b>{% endif %}
+
+{{ gettext('Введите новое время для чистки. Сменить дату размещения можно с помощью кнопок навигации или отправив ее вместе со временем.
+
+⌘ Формат:
+18 01
+18:01 16 8
+18 01 16.8.2020
+18 01 16 8 2020') }}

@@ -1,0 +1,37 @@
+# Consolidated to a single huey consumer (was: with-beat + a second --no-periodic
+# consumer). The plain `trafficbot-huey-tasks` deployment was removed to free
+# node memory; this pod runs both the periodic scheduler and task consumption.
+# Memory raised 600Mi -> 1Gi (capped at 1Gi: the node is small, higher risks
+# node-level eviction — bump the node pool before going past 1Gi).
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: trafficbot-huey-tasks-with-beat
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: trafficbot-huey-tasks-with-beat
+  template:
+    metadata:
+      labels:
+        app: trafficbot-huey-tasks-with-beat
+    spec:
+      containers:
+      - name: app
+        image: europe-central2-docker.pkg.dev/PROJECT_ID/postingbot/trafficbot:latest
+        command: ["/bin/sh"]
+        args: ["-c", "huey_consumer.py huey_app.huey_app -k thread -w 60 --max-delay 5"]
+        envFrom:
+          - configMapRef:
+              name: trafficbot-configmap
+        imagePullPolicy: Always
+        resources:
+          requests:
+#            cpu: '0.4'
+            memory: '500Mi'
+          limits:
+#            cpu: '0.4'
+            memory: '1Gi'
+      nodeSelector:
+        cloud.google.com/gke-nodepool: trafficbot-final

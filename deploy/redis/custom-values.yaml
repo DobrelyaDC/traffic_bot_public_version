@@ -1,0 +1,50 @@
+image:
+  tag: latest
+
+auth:
+  enabled: false
+
+master:
+  disableCommands:
+    - FLUSHDB
+  resources:
+    requests:
+      cpu: '0.25'
+      memory: '600Mi'
+    limits:
+      cpu: '0.5'
+      memory: '800Mi'
+  persistence:
+    size: "10G"
+  extraFlags:
+    - "--maxmemory-policy allkeys-lru"
+    - "--maxmemory 600mb"
+    - "--repl-backlog-size 600mb"
+    - "--maxclients 100000"
+  podAnnotations:
+    scheduler.alpha.kubernetes.io/node-selector: "cloud.google.com/gke-nodepool=trafficbot-final"
+  nodeSelector:
+    cloud.google.com/gke-nodepool: "trafficbot-final"
+
+replica:
+  disableCommands:
+    - FLUSHDB
+  replicaCount: 0
+  resources:
+    requests:
+      cpu: '0.5'
+      memory: '500Mi'
+    limits:
+      cpu: '0.5'
+      memory: '1800Mi'
+  persistence:
+    size: "10Gi"
+  extraFlags:
+    - "--maxmemory-policy allkeys-lru"
+    - "--maxmemory 1600mb"
+    - "--repl-backlog-size 1024mb"
+    - "--maxclients 100000"
+  podAnnotations:
+    scheduler.alpha.kubernetes.io/node-selector: "cloud.google.com/gke-nodepool=trafficbot-final"
+  nodeSelector:
+    cloud.google.com/gke-nodepool: "trafficbot-final"

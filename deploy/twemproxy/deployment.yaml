@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: twemproxy
+  namespace: trafficbot
+  labels:
+    app: twemproxy
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: twemproxy
+  template:
+    metadata:
+      labels:
+        app: twemproxy
+    spec:
+      containers:
+      - name: twemproxy
+        image: europe-central2-docker.pkg.dev/PROJECT_ID/postingbot/twemproxy:latest
+        imagePullPolicy: Always
+        ports:
+        - name: twemproxy
+          containerPort: 6380
+        resources:
+          requests:
+            memory: 256Mi
+            cpu: 100m
+        volumeMounts:
+        - name: "twemproxy-conf"
+          mountPath: "/etc/twemproxy/conf"
+      volumes:
+        - name: "twemproxy-conf"
+          configMap:
+            name: "twemproxy-conf"
+            items:
+              - key: "twemproxy.yml"
+                path: "twemproxy.yml"
+      nodeSelector:
+        cloud.google.com/gke-nodepool: trafficbot

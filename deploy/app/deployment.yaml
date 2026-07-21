@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: trafficbot
+  namespace: trafficbot
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: trafficbot
+  template:
+    metadata:
+      labels:
+        app: trafficbot
+    spec:
+      containers:
+      - name: app
+        image: europe-central2-docker.pkg.dev/PROJECT_ID/postingbot/trafficbot:latest
+        command: [ "python", "web_app.py" ]
+        envFrom:
+          - configMapRef:
+              name: trafficbot-configmap
+        ports:
+        - containerPort: 8081
+        volumeMounts:
+          - name: tmp-volume
+            mountPath: /tmp
+        resources:
+          requests:
+            cpu: '0.1'
+            memory: '500Mi'
+          limits:
+            cpu: '0.5'
+            memory: '550Mi'
+      volumes:
+        - name: tmp-volume
+          emptyDir:
+            sizeLimit: "5Gi"
+      nodeSelector:
+        cloud.google.com/gke-nodepool: trafficbot-final

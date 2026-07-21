@@ -1,0 +1,11 @@
+{{ gettext('На') }} {{ date }} {{ gettext('в канале') }} <b>{{ channel_name }}</b> {% if not has_scheduled_bulk_request %}{{ gettext('отсутствуют запланированные приемы заявок. Чтобы посмотреть другие даты воспользуйтесь кнопками ниже.') }}{% else %}{{ gettext('запланировано') }} <b>{{ count_scheduled_bulk_request }} {% if count_scheduled_bulk_request == 1 %}{{ gettext('прием заявок') }}{% elif count_scheduled_bulk_request <= 4 %}{{ gettext('приема заявок') }}{% else %}{{ gettext('приемов заявок') }}{% endif %}</b>.
+
+<b>{{ times }}</b>{% endif %}
+
+{{ gettext('Введите новое время для приема заявок. Сменить дату размещения можно с помощью кнопок навигации или отправив ее вместе со временем.
+
+⌘ Формат:
+18 01
+18:01 16 8
+18 01 16.8.2020
+18 01 16 8 2020') }}

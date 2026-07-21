@@ -1,0 +1,115 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: trafficbot-messages-second
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: trafficbot-messages-second
+  template:
+    metadata:
+      labels:
+        app: trafficbot-messages-second
+    spec:
+      containers:
+      - name: app
+        image: europe-central2-docker.pkg.dev/PROJECT_ID/postingbot/trafficbot:latest
+        command: ["python", "worker.py", "-rt", "messages", "-m", "400", '-tm', "25000"]
+        envFrom:
+          - configMapRef:
+              name: trafficbot-configmap
+        env:
+          - name: DISABLE_I18N
+            value: "1"
+        imagePullPolicy: Always
+        resources:
+          requests:
+#            cpu: '0.4'
+            memory: '350Mi'
+          limits:
+#            cpu: '0.8'
+            memory: '500Mi'
+      nodeSelector:
+        cloud.google.com/gke-nodepool: trafficbot-final
+      terminationGracePeriodSeconds: 1800
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: trafficbot-actions
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: trafficbot-actions
+  template:
+    metadata:
+      labels:
+        app: trafficbot-actions
+    spec:
+      containers:
+      - name: app
+        image: europe-central2-docker.pkg.dev/PROJECT_ID/postingbot/trafficbot:latest
+        command: ["python", "worker.py", "-rt", "actions", "-m", "680", '-tm', "10000000"]
+        envFrom:
+          - configMapRef:
+              name: trafficbot-configmap
+        env:
+          - name: DISABLE_I18N
+            value: "1"
+        imagePullPolicy: Always
+        resources:
+          requests:
+#            cpu: '0.5'
+            memory: '400Mi'
+          limits:
+#            cpu: '0.5'
+            memory: '800Mi'
+      affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+            - matchExpressions:
+              - key: cloud.google.com/gke-nodepool
+                operator: In
+                values:
+                - trafficbot-final
+                - default-pool-v1
+      terminationGracePeriodSeconds: 1800
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: trafficbot-bulk-request
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: trafficbot-bulk-request
+  template:
+    metadata:
+      labels:
+        app: trafficbot-bulk-request
+    spec:
+      containers:
+      - name: app
+        image: europe-central2-docker.pkg.dev/PROJECT_ID/postingbot/trafficbot:latest
+        command: ["python", "worker.py", "-rt", "bulk_request", "bulk_request_analyze", "-m", "380", '-tm', "10000000"]
+        envFrom:
+          - configMapRef:
+              name: trafficbot-configmap
+        env:
+          - name: DISABLE_I18N
+            value: "1"
+        imagePullPolicy: Always
+        resources:
+          requests:
+#            cpu: '0.5'
+            memory: '300Mi'
+          limits:
+#            cpu: '0.5'
+            memory: '500Mi'
+      nodeSelector:
+        cloud.google.com/gke-nodepool: trafficbot-final
+      terminationGracePeriodSeconds: 1800

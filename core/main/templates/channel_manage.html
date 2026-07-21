@@ -1,0 +1,18 @@
+<a href="{{ channel_link }}">{{ channel_name }}</a>
+
+{{ gettext('Статус') }}: {% if active %}🟢{% else %}🔴{% endif %}
+{% if not active %}{{ gettext('У бота нет доступа к этому каналу/группе и он не может принимать заявки. Проверьте, что бот добавлен правильно и имеет необходимые права.') }}{% else %}
+{{ gettext('Подписчиков') }}: <b>{{ count_subscriptions }}</b>
+
+{{ gettext('Последний прием') }}: <b>{{ last_approve_request }}</b>
+{{ gettext('Следующий прием') }}: <b>{{ next_approve_request }}</b>
+
+{{ gettext('Кол-во заявок') }}: <b>{{ pending_number }}</b>
+{{ gettext('Кол-во мест') }}: <b>{{ approve_number }}</b>
+
+🔖 <b>{{ gettext('Настройки приема') }}</b>
+
+{{ gettext('Автоприем') }}: <b>{{ auto_accept }}</b>
+{{ gettext('Часы приема') }}: <b>{{ opening_hours }}</b>
+{{ gettext('Регулярный прием') }}: <b>{{ regular_appointment }}</b>
+{% endif %}

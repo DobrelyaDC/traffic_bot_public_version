@@ -1,0 +1,8 @@
+👾 @{{ bot_name }}
+
+{{ gettext('На') }} {{ date }}{% if not has_scheduled_cleaning %} {{ gettext('отсутствуют запланированные чистки. Чтобы посмотреть другие даты воспользуйтесь кнопками ниже.') }}{% else %} {{ gettext('запланировано') }} <b>{{ count_cleanings }} {% if count_cleanings == 1 %}{{ gettext('чистка') }}{% elif count_cleanings <= 4 %}{{ gettext('чистки') }}{% else %}{{ gettext('чисток') }}{% endif %}</b>.
+
+{{ gettext('Вы можете посмотреть информацию о чистке нажав на время.
+
+☑️ - cобытие состоялось
+🔘 - событие запланировано') }}{% endif %}

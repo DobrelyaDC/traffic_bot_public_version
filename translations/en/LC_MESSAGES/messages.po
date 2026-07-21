@@ -1,0 +1,4000 @@
+# English translations for PROJECT.
+# Copyright (C) 2023 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2023.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-02-07 12:09+0200\n"
+"PO-Revision-Date: 2023-11-18 11:34+0200\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.11.0\n"
+
+#: core/child/message_bank.py:5
+msgid ""
+"🔎 Анализ аудитории начался!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"ID: <b>{analyze_id}</b>"
+msgstr ""
+"🔎 Audience analysis has started!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"ID: <b>{analyze_id}</b>"
+
+#: core/child/message_bank.py:11
+msgid ""
+"🔎 Анализ аудитории завершен!\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"ID: <b>{analyze_id}</b>\n"
+"\n"
+"🏳️ Старт: <b>{start_date}</b>\n"
+"🏁 Финиш: <b>{finish_date}</b>\n"
+"🏴 Продолжительность: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Кол-во активных: <b>{success_number}</b>\n"
+"⎥ Кол-во мертвых: <b>{failed_number}</b>"
+msgstr ""
+"🔎 Audience analysis for the bot <b>@{bot_name}</b> is completed!\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"ID: <b>{analyze_id}</b>\n"
+"\n"
+"🏳️ Start: <b>{start_date}</b>\n"
+"🏁 Finish: <b>{finish_date}</b>\n"
+"🏴 Duration: <b>{total_run_diff}</b>\n"
+"⎥ Active: <b>{success_number}</b>\n"
+"⎥ Dead: <b>{failed_number}</b>"
+
+#: core/child/message_bank.py:21
+msgid ""
+"🔎 Анализ аудитории остановлен!\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"ID: <b>{analyze_id}</b>\n"
+"\n"
+"🏳️ Старт: <b>{start_date}</b>\n"
+"🏁 Финиш: <b>{finish_date}</b>\n"
+"🏴 Продолжительность: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Кол-во активных: <b>{success_number}</b>\n"
+"⎥ Кол-во мертвых: <b>{failed_number}</b>"
+msgstr ""
+"🔎 Audience analysis has been stopped.\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"ID: <b>{analyze_id}</b>\n"
+"\n"
+"🏳️ Start: <b>{start_date}</b>\n"
+"🏁 Finish: <b>{finish_date}</b>\n"
+"🏴 Duration: <b>{total_run_diff}</b>\n"
+"⎥ Active: <b>{success_number}</b>\n"
+"⎥ Dead: <b>{failed_number}</b>"
+
+#: core/child/message_bank.py:31
+msgid ""
+"🔎 Анализ аудитории не может быть запущен!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"ID: <b>{analyze_id}</b>\n"
+"\n"
+"На боте сейчас запущена другая операция: {action_type}.\n"
+"\n"
+"Пожалуйста, дождитесь окончания текущей операции."
+msgstr ""
+"🔎 Audience analysis cannot be initiated.\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"ID: <b>{analyze_id}</b>\n"
+"\n"
+"Another operation is currently running on the bot: {action_type}.\n"
+"\n"
+"Please wait until the current operation is complete."
+
+#: core/child/message_bank.py:39
+msgid ""
+"📢 Рассылка не может быть запущена!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+"\n"
+"На боте сейчас запущена другая операция: {action_type}.\n"
+"\n"
+"Пожалуйста, дождитесь окончания текущей операции."
+msgstr ""
+"📢 Mailing analysis cannot be initiated!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+"\n"
+"Another operation is currently running on the bot: {action_type}.\n"
+"\n"
+"Please wait until the current operation is complete."
+
+#: core/child/message_bank.py:47
+msgid ""
+"📢 Админская рассылка не может быть запущена!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+"\n"
+"На боте сейчас запущена другая операция: {action_type}.\n"
+"\n"
+"Пожалуйста, дождитесь окончания текущей операции."
+msgstr ""
+"📢 Admin mailing analysis cannot be initiated!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+"\n"
+"Another operation is currently running on the bot: {action_type}.\n"
+"\n"
+"Please wait until the current operation is complete."
+
+#: core/child/message_bank.py:55
+msgid ""
+"📢 Рассылка началась!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+msgstr ""
+"📢 Mailing has started!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+
+#: core/child/message_bank.py:61
+msgid ""
+"📢 Рассылка завершилась!\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+"\n"
+"🏳️ Старт: <b>{start_date}</b>\n"
+"🏁 Финиш: <b>{finish_date}</b>\n"
+"🏴 Продолжительность: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Получили: {total_received}\n"
+"⎥ Заблокировали: {total_failed}"
+msgstr ""
+"📢 Mailing has finished!\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+"\n"
+"🏳️ Start: <b>{start_date}</b>\n"
+"🏁 Finish: <b>{finish_date}</b>\n"
+"🏴 Duration: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Received: {total_received}\n"
+"⎥ Blocked: {total_failed}"
+
+#: core/child/message_bank.py:71
+msgid ""
+"📢 Рассылка остановлена!\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+"\n"
+"🏳️ Старт: <b>{start_date}</b>\n"
+"🏁 Финиш: <b>{finish_date}</b>\n"
+"🏴 Продолжительность: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Получили: {total_received}\n"
+"⎥ Заблокировали: {total_failed}"
+msgstr ""
+"📢 Mailing has been stopped!\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+"\n"
+"🏳️ Start: <b>{start_date}</b>\n"
+"🏁 Finish: <b>{finish_date}</b>\n"
+"🏴 Duration: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Received: {total_received}\n"
+"⎥ Blocked: {total_failed}"
+
+#: core/child/message_bank.py:81
+msgid ""
+"📢 Админская рассылка началась!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+msgstr ""
+"📢 Admin mailing has started!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+
+#: core/child/message_bank.py:87
+msgid ""
+"📢 Админская рассылка завершилась!\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+"\n"
+"🏳️ Старт: <b>{start_date}</b>\n"
+"🏁 Финиш: <b>{finish_date}</b>\n"
+"🏴 Продолжительность: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Получили: {total_received}\n"
+"⎥ Заблокировали: {total_failed}"
+msgstr ""
+"📢 Admin mailing has finished!\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+"\n"
+"🏳️ Start: <b>{start_date}</b>\n"
+"🏁 Finish: <b>{finish_date}</b>\n"
+"🏴 Duration: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Received: {total_received}\n"
+"⎥ Blocked: {total_failed}"
+
+#: core/child/message_bank.py:97
+msgid ""
+"📢 Админская рассылка остановлена!\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+"\n"
+"🏳️ Старт: <b>{start_date}</b>\n"
+"🏁 Финиш: <b>{finish_date}</b>\n"
+"🏴 Продолжительность: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Получили: {total_received}\n"
+"⎥ Заблокировали: {total_failed}"
+msgstr ""
+"📢 Admin mailing has been stopped!\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"ID: <b>{mailing_id}</b>\n"
+"\n"
+"🏳️ Start: <b>{start_date}</b>\n"
+"🏁 Finish: <b>{finish_date}</b>\n"
+"🏴 Duration: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Received: {total_received}\n"
+"⎥ Blocked: {total_failed}"
+
+#: core/child/message_bank.py:107
+msgid ""
+"🧹 Чистка не может быть запущена!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"Тип: <b>{regular_name}</b>\n"
+"Действие: <b>{cleaning_type}</b>\n"
+"ID: <b>{cleaning_id}</b>\n"
+"\n"
+"На боте сейчас запущена другая операция: {action_type}.\n"
+"\n"
+"Пожалуйста, дождитесь окончания текущей операции."
+msgstr ""
+"🧹 Cleaning cannot be initiated!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"Type: <b>{regular_name}</b>\n"
+"Action: <b>{cleaning_type}</b>\n"
+"ID: <b>{cleaning_id}</b>\n"
+"\n"
+"Another operation is currently running on the bot: {action_type}.\n"
+"\n"
+"Please wait until the current operation is complete."
+
+#: core/child/message_bank.py:117
+msgid ""
+"🧹 Чистка началась!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"Тип: <b>{regular_name}</b>\n"
+"Действие: <b>{cleaning_type}</b>\n"
+"ID: <b>{cleaning_id}</b>"
+msgstr ""
+"🧹 Cleaning has started!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"Type: <b>{regular_name}</b>\n"
+"Action: <b>{cleaning_type}</b>\n"
+"ID: <b>{cleaning_id}</b>"
+
+#: core/child/message_bank.py:125
+msgid ""
+"🧹 Чистка завершилась!\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"Тип: <b>{regular_name}</b>\n"
+"Действие: <b>{cleaning_type}</b>\n"
+"ID: <b>{cleaning_id}</b>\n"
+"\n"
+"🏳️ Старт: <b>{start_date}</b>\n"
+"🏁 Финиш: <b>{finish_date}</b>\n"
+"🏴 Продолжительность: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Удалено сообщений: {total_deleted}"
+msgstr ""
+"🧹 Cleaning has finished!\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"Type: <b>{regular_name}</b>\n"
+"Action: <b>{cleaning_type}</b>\n"
+"ID: <b>{cleaning_id}</b>\n"
+"\n"
+"🏳️ Start: <b>{start_date}</b>\n"
+"🏁 Finish: <b>{finish_date}</b>\n"
+"🏴 Duration: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Deleted messages: {total_deleted}"
+
+#: core/child/message_bank.py:136
+msgid ""
+"🧹 Чистка остановлена!\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"Тип: <b>{regular_name}</b>\n"
+"Действие: <b>{cleaning_type}</b>\n"
+"ID: <b>{cleaning_id}</b>\n"
+"\n"
+"🏳️ Старт: <b>{start_date}</b>\n"
+"🏁 Финиш: <b>{finish_date}</b>\n"
+"🏴 Продолжительность: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Удалено сообщений: {total_deleted}"
+msgstr ""
+"🧹 Cleaning has been stopped!\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"Type: <b>{regular_name}</b>\n"
+"Action: <b>{cleaning_type}</b>\n"
+"ID: <b>{cleaning_id}</b>\n"
+"\n"
+"🏳️ Start: <b>{start_date}</b>\n"
+"🏁 Finish: <b>{finish_date}</b>\n"
+"🏴 Duration: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Deleted messages: {total_deleted}"
+
+#: core/child/message_bank.py:147
+msgid ""
+"🕹️ Прием заявок не может быть запущен на канале <b>{channel_name}</b>!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"Тип: <b>{regular_name}</b>\n"
+"Действие: <b>{bulk_request_type}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"На боте сейчас запущена другая операция: {action_type}.\n"
+"\n"
+"Пожалуйста, дождитесь окончания текущей операции."
+msgstr ""
+"🕹️ Bulk request approval cannot be initiated on channel "
+"<b>{channel_name}</b>!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"Type: <b>{regular_name}</b>\n"
+"Action: <b>{bulk_request_type}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"Another operation is currently running on the bot: {action_type}.\n"
+"\n"
+"Please wait until the current operation is complete."
+
+#: core/child/message_bank.py:157
+msgid ""
+"🕹️ Обработка заявок не может быть запущена на канале "
+"<b>{channel_name}</b>!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"Тип: <b>{regular_name}</b>\n"
+"Действие: <b>{bulk_request_type}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"На боте сейчас запущена другая операция: {action_type}.\n"
+"\n"
+"Пожалуйста, дождитесь окончания текущей операции."
+msgstr ""
+"🕹️ Bulk request processing cannot be initiated on channel "
+"<b>{channel_name}</b>!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"Type: <b>{regular_name}</b>\n"
+"Action: <b>{bulk_request_type}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"Another operation is currently running on the bot: {action_type}.\n"
+"\n"
+"Please wait until the current operation is complete."
+
+#: core/child/message_bank.py:167
+msgid ""
+"🕹️ Начался прием заявок на канале <b>{channel_name}</b>!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"Тип: <b>{regular_name}</b>\n"
+"Действие: <b>{bulk_request_type}</b>\n"
+"Кол-во мест: <b>{approve_number}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"⎥ Кол-во заявок: {pending_number}\n"
+msgstr ""
+"🕹️ Bulk request approval has started on channel <b>{channel_name}</b>!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"Type: <b>{regular_name}</b>\n"
+"Action: <b>{bulk_request_type}</b>\n"
+"Slots limit: <b>{approve_number}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"⎥ Pending requests: {pending_number}\n"
+
+#: core/child/message_bank.py:177
+msgid ""
+"🕹️ Началась обработка заявок на канале <b>{channel_name}</b>!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"Тип: <b>{regular_name}</b>\n"
+"Действие: <b>{bulk_request_type}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"⎥ Кол-во заявок: {pending_number}"
+msgstr ""
+"🕹️ Bulk request processing has started on channel <b>{channel_name}</b>!\n"
+"📆 <b>{date}</b>\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"Type: <b>{regular_name}</b>\n"
+"Action: <b>{bulk_request_type}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"⎥ Pending requests: {pending_number}"
+
+#: core/child/message_bank.py:186
+msgid ""
+"🕹️ Прием заявок на канале <b>{channel_name}</b> закончился.\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"Тип: <b>{regular_name}</b>\n"
+"Действие: <b>{bulk_request_type}</b>\n"
+"Кол-во мест: <b>{approve_number}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"🏳️ Старт: <b>{start_date}</b>\n"
+"🏁 Финиш: <b>{finish_date}</b>\n"
+"🏴 Продолжительность: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Кол-во заявок: <b>{pending_number}</b>\n"
+"⎥ Кол-во успешных: <b>{joined_number}</b>\n"
+"⎥ Пропущеные: <b>{missed_number}</b>"
+msgstr ""
+"🕹️ Bulk request approval on channel <b>{channel_name}</b> has finished.\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"Type: <b>{regular_name}</b>\n"
+"Action: <b>{bulk_request_type}</b>\n"
+"Slots limit: <b>{approve_number}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"🏳️ Start: <b>{start_date}</b>\n"
+"🏁 Finish: <b>{finish_date}</b>\n"
+"🏴 Duration: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Requests: <b>{pending_number}</b>\n"
+"⎥ Successful: <b>{joined_number}</b>\n"
+"⎥ Missed: <b>{missed_number}</b>"
+
+#: core/child/message_bank.py:200
+msgid ""
+"🕹️ Закончилась обработка заявок на канале <b>{channel_name}</b>.\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"Тип: <b>{regular_name}</b>\n"
+"Действие: <b>{bulk_request_type}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"🏳️ Старт: <b>{start_date}</b>\n"
+"🏁 Финиш: <b>{finish_date}</b>\n"
+"🏴 Продолжительность: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Кол-во заявок: <b>{pending_number}</b>\n"
+"⎥ Кол-во успешных: <b>{joined_number}</b>\n"
+"⎥ Пропущеные: <b>{missed_number}</b>"
+msgstr ""
+"🕹️ Bulk request processing has finished on channel <b>{channel_name}</b>."
+"\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"Type: <b>{regular_name}</b>\n"
+"Action: <b>{bulk_request_type}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"🏳️ Start: <b>{start_date}</b>\n"
+"🏁 Finish: <b>{finish_date}</b>\n"
+"🏴 Duration: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Requests: <b>{pending_number}</b>\n"
+"⎥ Successful: <b>{joined_number}</b>\n"
+"⎥ Missed: <b>{missed_number}</b>"
+
+#: core/child/message_bank.py:213
+msgid ""
+"🕹️ Прием заявок на канале {channel_name} был прерван.\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"Тип: <b>{regular_name}</b>\n"
+"Действие: <b>{bulk_request_type}</b>\n"
+"Кол-во мест: <b>{approve_number}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"🏳️ Старт: <b>{start_date}</b>\n"
+"🏁 Финиш: <b>{finish_date}</b>\n"
+"🏴 Продолжительность: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Кол-во заявок: <b>{pending_number}</b>\n"
+"⎥ Кол-во успешных: <b>{joined_number}</b>\n"
+"⎥ Пропущеные: <b>{missed_number}</b>\n"
+"⎥ В ожидании: <b>{left_number}</b>"
+msgstr ""
+"🕹️ Bulk request approval on channel {channel_name} has been stopped.\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"Type: <b>{regular_name}</b>\n"
+"Action: <b>{bulk_request_type}</b>\n"
+"Slots limit: <b>{approve_number}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"🏳️ Start: <b>{start_date}</b>\n"
+"🏁 Finish: <b>{finish_date}</b>\n"
+"🏴 Duration: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Requests: <b>{pending_number}</b>\n"
+"⎥ Successful: <b>{joined_number}</b>\n"
+"⎥ Missed: <b>{missed_number}</b>\n"
+"⎥ Pending: <b>{left_number}</b>"
+
+#: core/child/message_bank.py:228
+msgid ""
+"🕹️ Обработка заявок на канале <b>{channel_name}</b> был прервана.\n"
+"\n"
+"Бот: <b>@{bot_name}</b>\n"
+"Тип: <b>{regular_name}</b>\n"
+"Действие: <b>{bulk_request_type}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"🏳️ Старт: <b>{start_date}</b>\n"
+"🏁 Финиш: <b>{finish_date}</b>\n"
+"🏴 Продолжительность: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Кол-во заявок: {pending_number}\n"
+"⎥ Кол-во успешных: {joined_number}\n"
+"⎥ Пропущеные: {missed_number}"
+msgstr ""
+"🕹️ Bulk request processing on channel <b>{channel_name}</b> has been "
+"stopped.\n"
+"\n"
+"Bot: <b>@{bot_name}</b>\n"
+"Type: <b>{regular_name}</b>\n"
+"Action: <b>{bulk_request_type}</b>\n"
+"ID: <b>{bulk_request_id}</b>\n"
+"\n"
+"🏳️ Start: <b>{start_date}</b>\n"
+"🏁 Finish: <b>{finish_date}</b>\n"
+"🏴 Duration: <b>{total_run_diff}</b>\n"
+"\n"
+"⎥ Requests: {pending_number}\n"
+"⎥ Successful: {joined_number}\n"
+"⎥ Missed: {missed_number}"
+
+#: core/child/message_bank.py:241
+msgid ""
+"🔸 <b>Внимание!</b>\n"
+"Подписка на <b>@{bot_name}</b> истекает через <b>{days}</b> {day_prefix}."
+"\n"
+"Чтобы продлить тариф, воспользуйтесь командой /prime\n"
+"\n"
+"Подписка действует до {represent_date}"
+msgstr ""
+"🔸 <b>Attention!</b>\n"
+"Subscription on <b>@{bot_name}</b> expires in <b>{days}</b> {day_prefix}."
+"\n"
+"To renew the subscription, use the /prime command\n"
+"\n"
+"Subscription is valid until {represent_date}"
+
+#: core/child/message_bank.py:247 core/main/message_bank.py:648
+msgid "день"
+msgstr "day"
+
+#: core/child/message_bank.py:248 core/main/message_bank.py:649
+msgid "дней"
+msgstr "days"
+
+#: core/child/message_bank.py:249 core/main/message_bank.py:650
+msgid "дня"
+msgstr "days"
+
+#: core/child/message_bank.py:250
+msgid ""
+"🧹 <b>Не забудьте воспользоваться чисткой!</b>\n"
+"\n"
+"Бот: @{bot_name}\n"
+"\n"
+"Прошло <b>24 часа</b> с момента последний чистки на боте.\n"
+"Напоминаем, что Telegram позволяет удалять сообщения только за последние "
+"48 часов.\n"
+"\n"
+"Для быстрого доступа, воспользуйтесь командой /clean"
+msgstr ""
+"🧹 <b> Don't forget to use cleaning!</b>\n"
+"\n"
+"Bot: @{bot_name}\n"
+"\n"
+"<b>24 hours</b> have passed since the last cleaning on the bot.\n"
+"Let us remind you that Telegram allows deleting messages only within the "
+"last 48 hours.\n"
+"\n"
+"For quick access, use the /cleaning command"
+
+#: core/child/message_bank.py:257
+msgid ""
+"🧹 <b>Не забудьте воспользоваться чисткой!</b>\n"
+"\n"
+"Бот: @{bot_name}\n"
+"\n"
+"Прошло <b>40 часов</b> с момента последний чистки на боте.\n"
+"Напоминаем, что Telegram позволяет удалять сообщения только за последние "
+"48 часов.\n"
+"\n"
+"Для быстрого доступа, воспользуйтесь командой /clean"
+msgstr ""
+"🧹 <b> Don't forget to use cleaning!</b>\n"
+"\n"
+"Bot: @{bot_name}\n"
+"\n"
+"<b>40 hours</b> have passed since the last cleaning on the bot.\n"
+"Let us remind you that Telegram allows deleting messages only within the "
+"last 48 hours.\n"
+"\n"
+"For quick access, use the /cleaning command"
+
+#: core/child/validators.py:5
+msgid "Упс! Что то пошло не так, нажмите кнопку /start или попробуйте еще!"
+msgstr "Oops! Something went wrong, press the /start button or try again!"
+
+#: core/child/validators.py:8
+msgid ""
+"✘ Неверный формат.\n"
+"\n"
+"Попробуйте прислать токен еще раз или просто перешлите сообщение c "
+"токеном от @BotFather."
+msgstr ""
+"✘ Invalid format.\n"
+"\n"
+"Try sending the token again or simply forward the message with the token "
+"from @BotFather."
+
+#: core/main/buttons.py:115
+msgid "➕ Добавить бота"
+msgstr "➕ Add bot"
+
+#: core/main/buttons.py:120
+msgid "greeting_types"
+msgstr "greeting_types"
+
+#: core/main/buttons.py:125
+msgid "channel_manage"
+msgstr "channel_manage"
+
+#: core/main/buttons.py:130
+msgid "subscription_type"
+msgstr "subscription_type"
+
+#: core/main/buttons.py:135
+msgid "content_plan_mailing"
+msgstr "content_plan_mailing"
+
+#: core/main/buttons.py:140 core/main/buttons.py:150
+msgid "content_plan_bulk_request"
+msgstr "content_plan_bulk_request"
+
+#: core/main/buttons.py:145
+msgid "content_plan_cleaning"
+msgstr "content_plan_cleaning"
+
+#: core/main/buttons.py:155
+msgid "schedule_bulk_request"
+msgstr "schedule_bulk_request"
+
+#: core/main/buttons.py:160
+msgid "help"
+msgstr "help"
+
+#: core/main/buttons.py:165
+msgid "win"
+msgstr "win"
+
+#: core/main/buttons.py:170
+msgid "Добавить креатив ➕"
+msgstr "Add creative ➕"
+
+#: core/main/buttons.py:174
+msgid "➕ Добавить канал"
+msgstr "➕ Add channel"
+
+#: core/main/buttons.py:178
+msgid "Изменить медиа"
+msgstr "Change media"
+
+#: core/main/buttons.py:182
+msgid "Добавить медиа"
+msgstr "Add media"
+
+#: core/main/buttons.py:186
+msgid "Редактировать альбом"
+msgstr "Edit album"
+
+#: core/main/buttons.py:190
+msgid "❮ Назад"
+msgstr "❮ Back"
+
+#: core/main/buttons.py:194
+msgid "Дублировать"
+msgstr "Duplicate"
+
+#: core/main/buttons.py:198
+msgid "Дата: {pic}"
+msgstr "Date: {pic}"
+
+#: core/main/buttons.py:202
+msgid "Изменить порядок"
+msgstr "Change order"
+
+#: core/main/buttons.py:206
+msgid "Изменить email"
+msgstr "Change email"
+
+#: core/main/buttons.py:210
+msgid "Оплатить бонусами"
+msgstr "Pay with bonus"
+
+#: core/main/buttons.py:214
+msgid "💰 Оплата подписки"
+msgstr "💰 Subscription payment"
+
+#: core/main/buttons.py:218
+msgid "Оплатить"
+msgstr "Pay"
+
+#: core/main/buttons.py:222
+msgid "Оплатить криптовалютой"
+msgstr "Pay with cryptocurrency"
+
+#: core/main/buttons.py:226
+msgid "Оплатить картой"
+msgstr "Pay with card"
+
+#: core/main/buttons.py:230 core/main/message_bank.py:445
+msgid "Все интервалы"
+msgstr "All intervals"
+
+#: core/main/buttons.py:234
+msgid "Выключить"
+msgstr "Off"
+
+#: core/main/buttons.py:238 core/main/tools.py:1581
+msgid "После заявки"
+msgstr "After request"
+
+#: core/main/buttons.py:242 core/main/tools.py:1582
+msgid "После капчи"
+msgstr "After captcha"
+
+#: core/main/buttons.py:246 core/main/tools.py:1584
+msgid "Отклонять всех"
+msgstr "Reject all"
+
+#: core/main/buttons.py:250 core/main/templates/channel_manage.html:16
+msgid "Часы приема"
+msgstr "Reception hours"
+
+#: core/main/buttons.py:254
+msgid "Каждый день"
+msgstr "Daily"
+
+#: core/main/buttons.py:258
+msgid "Через день"
+msgstr "Every other day"
+
+#: core/main/buttons.py:262
+msgid "Сохранить"
+msgstr "Save"
+
+#: core/main/buttons.py:266 core/main/buttons.py:618 core/main/tools.py:1746
+msgid "Принять всех"
+msgstr "Accept all"
+
+#: core/main/buttons.py:270
+msgid "⏳ Обновить время"
+msgstr "⏳ Update time"
+
+#: core/main/buttons.py:274
+msgid "⏳ Выбрать другое время"
+msgstr "⏳ Choose different time"
+
+#: core/main/buttons.py:278 core/main/tools.py:142 core/main/tools.py:1566
+#: core/main/tools.py:1732
+msgid "Чистка"
+msgstr "Cleaning"
+
+#: core/main/buttons.py:282 core/main/tools.py:1567
+msgid "Прием заявок"
+msgstr "Approve requests"
+
+#: core/main/buttons.py:286
+msgid "Задержка"
+msgstr "Delay"
+
+#: core/main/buttons.py:290 core/main/tools.py:140 core/main/tools.py:1565
+#: core/main/tools.py:1733 core/main/tools.py:1734
+msgid "Рассылка"
+msgstr "Mailing"
+
+#: core/main/buttons.py:294 core/main/tools.py:146
+msgid "Креативы"
+msgstr "Creatives"
+
+#: core/main/buttons.py:298 core/main/tools.py:145
+msgid "Контент-план"
+msgstr "Content plan"
+
+#: core/main/buttons.py:302 core/main/tools.py:147
+msgid "Настройки"
+msgstr "Settings"
+
+#: core/main/buttons.py:306
+msgid "Мои боты"
+msgstr "My bots"
+
+#: core/main/buttons.py:310 core/main/tools.py:139
+msgid "Приветствие"
+msgstr "Greetings"
+
+#: core/main/buttons.py:314 core/main/tools.py:144
+msgid "Закуп"
+msgstr "Purchase"
+
+#: core/main/buttons.py:318
+msgid "Обновить"
+msgstr "Update"
+
+#: core/main/buttons.py:322 core/main/tools.py:141
+msgid "Капча"
+msgstr "Captcha"
+
+#: core/main/buttons.py:326 core/main/tools.py:143
+msgid "Каналы"
+msgstr "Channels"
+
+#: core/main/buttons.py:330 core/main/templates/choice_subscription_type.html:3
+#: core/main/templates/main_menu.html:6
+msgid "Подписка"
+msgstr "Subscription"
+
+#: core/main/buttons.py:334
+msgid "Уведомления"
+msgstr "Notifications"
+
+#: core/main/buttons.py:338 core/main/tools.py:1731
+msgid "Анализ"
+msgstr "Analysis"
+
+#: core/main/buttons.py:342
+msgid "Клавиатура"
+msgstr "Keyboard"
+
+#: core/main/buttons.py:346
+msgid "Часовой пояс"
+msgstr "Timezone"
+
+#: core/main/buttons.py:350
+msgid "Глобальные настройки в Nova"
+msgstr "Global settings in Nova"
+
+#: core/main/buttons.py:354
+msgid "Безопасный режим: {pic}"
+msgstr "Safe mode: {pic}"
+
+#: core/main/buttons.py:358 core/main/templates/main_menu.html:12
+msgid "Последняя рассылка"
+msgstr "Last mailing"
+
+#: core/main/buttons.py:362 core/main/templates/main_menu.html:13
+msgid "Последняя чистка"
+msgstr "Last cleaning"
+
+#: core/main/buttons.py:366
+msgid "Гео языки"
+msgstr "Geo languages"
+
+#: core/main/buttons.py:370
+msgid "Кол-во приветствий"
+msgstr "Greetings"
+
+#: core/main/buttons.py:374
+msgid "Кол-во креативов"
+msgstr "Creatives"
+
+#: core/main/buttons.py:378
+msgid "🔈 о подписке"
+msgstr "🔈 about subscription"
+
+#: core/main/buttons.py:382
+msgid "🔈 о чистке"
+msgstr "🔈 about cleaning"
+
+#: core/main/buttons.py:386
+msgid "🔈 о конце закупа"
+msgstr "🔈 about end of purchase"
+
+#: core/main/buttons.py:390
+msgid "🔎 Начать анализ"
+msgstr "🔎 Start analysis"
+
+#: core/main/buttons.py:394
+msgid "♦️ Остановить анализ"
+msgstr "♦️ Stop analysis"
+
+#: core/main/buttons.py:398
+msgid "♦️ Остановить рассылку"
+msgstr "♦️ Stop mailing"
+
+#: core/main/buttons.py:402
+msgid "♦️ Остановить чистку"
+msgstr "♦️ Stop cleaning"
+
+#: core/main/buttons.py:406
+msgid "Начать"
+msgstr "Start"
+
+#: core/main/buttons.py:410
+msgid "Регулярная чистка"
+msgstr "Regular cleaning"
+
+#: core/main/buttons.py:414
+msgid "Почистить мертвых"
+msgstr "Clean up dead users"
+
+#: core/main/buttons.py:418
+msgid "Почистить"
+msgstr "Clean up"
+
+#: core/main/buttons.py:422
+msgid "Замена ссылок"
+msgstr "Replace links"
+
+#: core/main/buttons.py:426
+msgid "Изменить текст"
+msgstr "Change text"
+
+#: core/main/buttons.py:430
+msgid "Открепить медиа"
+msgstr "Detach media"
+
+#: core/main/buttons.py:434
+msgid "Прикрепить медиа"
+msgstr "Attach media"
+
+#: core/main/buttons.py:438
+msgid "Превью: {preview}"
+msgstr "Preview: {preview}"
+
+#: core/main/buttons.py:442
+msgid "Удалить описание"
+msgstr "Remove description"
+
+#: core/main/buttons.py:446
+msgid "Изменить описание"
+msgstr "Change desciption"
+
+#: core/main/buttons.py:450
+msgid "Добавить описание"
+msgstr "Add description"
+
+#: core/main/buttons.py:454
+msgid "URL-кнопки"
+msgstr "URL buttons"
+
+#: core/main/buttons.py:458
+msgid "🗑 URL-кнопки"
+msgstr "🗑 URL buttons"
+
+#: core/main/buttons.py:462
+msgid "{pic} URL-кнопки"
+msgstr "{pic} URL buttons"
+
+#: core/main/buttons.py:466
+msgid "Реакции"
+msgstr "Reactions"
+
+#: core/main/buttons.py:470
+msgid "🗑 Реакции"
+msgstr "🗑 Reactions"
+
+#: core/main/buttons.py:474
+msgid "{pic} Реакции"
+msgstr "{pic} Reactions"
+
+#: core/main/buttons.py:478
+msgid "❮ Отменить"
+msgstr "❮ Cancel"
+
+#: core/main/buttons.py:482
+msgid "Готово ❯"
+msgstr "Done ❯"
+
+#: core/main/buttons.py:486 core/main/tools.py:1551 core/main/tools.py:1741
+msgid "Глобальная"
+msgstr "Global"
+
+#: core/main/buttons.py:490 core/main/tools.py:1553 core/main/tools.py:1742
+msgid "Только приветствия"
+msgstr "Greetings only"
+
+#: core/main/buttons.py:494 core/main/tools.py:1743
+msgid "Только рассылку"
+msgstr "Mailing only"
+
+#: core/main/buttons.py:498
+msgid "В тексте"
+msgstr "In text"
+
+#: core/main/buttons.py:502
+msgid "В кнопках"
+msgstr "In buttons"
+
+#: core/main/buttons.py:506
+msgid "Заменить все"
+msgstr "Change all"
+
+#: core/main/buttons.py:510
+msgid "Выбрать все"
+msgstr "Select all"
+
+#: core/main/buttons.py:514
+msgid "Снять все"
+msgstr "Remove all"
+
+#: core/main/buttons.py:518
+msgid "Копировать"
+msgstr "Copy"
+
+#: core/main/buttons.py:522
+msgid "Редактировать"
+msgstr "Edit"
+
+#: core/main/buttons.py:526
+msgid "Удалить"
+msgstr "Delete"
+
+#: core/main/buttons.py:530
+msgid "Удалить канал"
+msgstr "Delete channel"
+
+#: core/main/buttons.py:534
+msgid "Поддержка"
+msgstr "Support"
+
+#: core/main/buttons.py:538
+msgid "Название"
+msgstr "Name"
+
+#: core/main/buttons.py:542
+msgid "Использовать"
+msgstr "Use"
+
+#: core/main/buttons.py:546
+msgid "Переслать"
+msgstr "Forward"
+
+#: core/main/buttons.py:550
+msgid "Для приветствия"
+msgstr "For greeting"
+
+#: core/main/buttons.py:554
+msgid "Для рассылки"
+msgstr "For mailing"
+
+#: core/main/buttons.py:558 core/main/templates/main_menu.html:20
+msgid "Статистика"
+msgstr "Statistics"
+
+#: core/main/buttons.py:562
+msgid "Статистика нажатий"
+msgstr "Click Statistics"
+
+#: core/main/buttons.py:566
+msgid "Сообщение"
+msgstr "Message"
+
+#: core/main/buttons.py:570
+msgid "Создать"
+msgstr "Create"
+
+#: core/main/buttons.py:574
+msgid "Создать ➕"
+msgstr "Create ➕"
+
+#: core/main/buttons.py:578
+msgid "Стандарт"
+msgstr "Standart"
+
+#: core/main/buttons.py:582
+msgid "Большая"
+msgstr "Large"
+
+#: core/main/buttons.py:586
+msgid "Перед приветствием"
+msgstr "Before greeting"
+
+#: core/main/buttons.py:590
+msgid "По желанию"
+msgstr "Optional"
+
+#: core/main/buttons.py:594
+msgid "Применить"
+msgstr "Apply"
+
+#: core/main/buttons.py:598
+msgid "Без задержки"
+msgstr "No delay"
+
+#: core/main/buttons.py:602
+msgid "Запустить"
+msgstr "Start"
+
+#: core/main/buttons.py:606
+msgid "Запустить админскую"
+msgstr "Launch admin mailing"
+
+#: core/main/buttons.py:610
+msgid "Запланировать"
+msgstr "Schedule"
+
+#: core/main/buttons.py:614
+msgid "Запланировать прием заявок"
+msgstr "Schedule approving requests"
+
+#: core/main/buttons.py:622 core/main/tools.py:1747
+msgid "Отклонить всех"
+msgstr "Reject all"
+
+#: core/main/buttons.py:626 core/main/tools.py:1748
+msgid "Проверить вступивших"
+msgstr "Check joined"
+
+#: core/main/buttons.py:630
+msgid "🛑 Остановить обработку заявок"
+msgstr "♦️ Stop processing requests"
+
+#: core/main/buttons.py:634 core/main/tools.py:1749
+msgid "Обнулить показатели"
+msgstr "Reset indicators"
+
+#: core/main/buttons.py:638
+msgid "❌ Обнулить показатели"
+msgstr "❌ Reset indicators"
+
+#: core/main/buttons.py:642
+msgid "По расписанию → {pic}"
+msgstr "On schedule → {pic}"
+
+#: core/main/buttons.py:646
+msgid "Без чистки"
+msgstr "No cleaning"
+
+#: core/main/buttons.py:650
+msgid "После{number} приветствия"
+msgstr "After{number} greeting"
+
+#: core/main/buttons.py:654
+msgid "Спойлер: {pic}"
+msgstr "Spoiler: {pic}"
+
+#: core/main/buttons.py:658
+msgid "🗓 Развернуть календарь"
+msgstr "🗓 Expand calendar"
+
+#: core/main/buttons.py:662
+msgid "🗓 Свернуть календарь"
+msgstr "🗓 Collapse calendar"
+
+#: core/main/buttons.py:666
+msgid "Да, все верно"
+msgstr "Yes, correct"
+
+#: core/main/buttons.py:670
+msgid "Изменить дату"
+msgstr "Change date"
+
+#: core/main/buttons.py:674
+msgid "Изменить"
+msgstr "Change"
+
+#: core/main/buttons.py:678
+msgid "Массовая обработка заявок"
+msgstr "Bulk request processing"
+
+#: core/main/buttons.py:682 core/main/templates/channel_manage.html:15
+msgid "Автоприем"
+msgstr "Auto-accept"
+
+#: core/main/buttons.py:686 core/main/templates/channel_manage.html:17
+msgid "Регулярный прием"
+msgstr "Regular accept"
+
+#: core/main/buttons.py:691 core/main/templates/channel_manage.html:13
+msgid "Настройки приема"
+msgstr "Manage requests"
+
+#: core/main/buttons.py:695
+msgid "📆 Расписание"
+msgstr "📆 Schedule"
+
+#: core/main/buttons.py:700
+msgid "Включить расписание"
+msgstr "Enable schedule"
+
+#: core/main/buttons.py:704
+msgid "Отключить расписание"
+msgstr "Disable schedule"
+
+#: core/main/buttons.py:708
+msgid "Проверить"
+msgstr "Check"
+
+#: core/main/buttons.py:712
+msgid "Отключить канал"
+msgstr "Disable channel"
+
+#: core/main/buttons.py:716
+msgid "⏱ Интервал"
+msgstr "⏱ Interval"
+
+#: core/main/buttons.py:720
+msgid "⬇️ Импорт"
+msgstr "⬇️ Import"
+
+#: core/main/buttons.py:725
+msgid "⬇️ Экспорт"
+msgstr "⬇️ Export"
+
+#: core/main/buttons.py:729
+msgid "🗑 Очистить"
+msgstr "🗑 Clean"
+
+#: core/main/buttons.py:733
+msgid "➕ Добавить время"
+msgstr "➕ Add time"
+
+#: core/main/buttons.py:737
+msgid ""
+"Неверный формат времени.\n"
+"\n"
+"Введите время в формате <b>18:01</b> или <b>18 01</b>."
+msgstr ""
+"Invalid time format.\n"
+"\n"
+"Enter time in format <b>18:01</b> or <b>18 01</b>."
+
+#: core/main/buttons.py:741
+msgid "Выберите язык."
+msgstr "Choose language."
+
+#: core/main/buttons.py:742
+msgid "Українська"
+msgstr "Українська"
+
+#: core/main/buttons.py:743
+msgid "English"
+msgstr "English"
+
+#: core/main/buttons.py:744
+msgid "Русский"
+msgstr "Русский"
+
+#: core/main/buttons.py:745
+msgid "После смены языка не забудьте нажать /start во всех остальных ботах!"
+msgstr ""
+"After changing the language, don't forget to press /start in all other "
+"bots"
+
+#: core/main/buttons.py:749
+msgid "Закрыть"
+msgstr "Close"
+
+#: core/main/buttons.py:753
+msgid "Все запланированные рассылки"
+msgstr "All scheduled mailings"
+
+#: core/main/buttons.py:757
+msgid "Все запланированные чистки"
+msgstr "All scheduled cleanings"
+
+#: core/main/buttons.py:761
+msgid "Все запланированные приемы заявок"
+msgstr "All scheduled request approvals"
+
+#: core/main/buttons.py:765
+msgid "Попробуйте"
+msgstr "Try"
+
+#: core/main/buttons.py:769
+msgid ""
+"\n"
+"Nova — многофункциональный сервис для владельцев и админов "
+"Telegram-каналов, в котором можно создать надежного бота для постинга и "
+"трафик ботов для монетизации аудитории."
+msgstr ""
+"\n"
+"Nova is a multifunctional service for owners and administrators of "
+"Telegram channels where you can create a reliable bot for posting and "
+"traffic bots for monetization of audience."
+
+#: core/main/buttons.py:774
+msgid "Рассказать друзьям"
+msgstr "Tell friends"
+
+#: core/main/buttons.py:778
+msgid "Дополнительные ветки"
+msgstr "Additional branches"
+
+#: core/main/buttons.py:782
+msgid "Добавить ссылку"
+msgstr "Add link"
+
+#: core/main/buttons.py:786
+msgid "Изменить ссылки"
+msgstr "Edit links"
+
+#: core/main/buttons.py:790
+msgid "Удалить все ссылки"
+msgstr "Delete all links"
+
+#: core/main/buttons.py:794
+msgid "Изменить ветку"
+msgstr "Change branch"
+
+#: core/main/buttons.py:798
+msgid "Основная ветка"
+msgstr "Main branch"
+
+#: core/main/buttons.py:802
+msgid "Ветка"
+msgstr "Branch"
+
+#: core/main/buttons.py:806
+msgid "Сутки"
+msgstr "Day"
+
+#: core/main/buttons.py:810 core/main/templates/main_menu.html:28
+msgid "Неделя"
+msgstr "Week"
+
+#: core/main/buttons.py:814
+msgid "Месяц"
+msgstr "Month"
+
+#: core/main/message_bank.py:5
+msgid "👾 <b>Мои боты</b>: {count_bots}/∞"
+msgstr "👾 <b>My bots</b>: {count_bots}/∞"
+
+#: core/main/message_bank.py:8
+msgid ""
+"Чтобы воспользоваться доступными функциями и ощутить все преимущества "
+"сервиса Nova Трафик, добавьте своего первого бота."
+msgstr ""
+"To take advantage of available features and experience all the benefits "
+"of Nova Traffic, add your first bot."
+
+#: core/main/message_bank.py:12
+msgid "👏 Все получилось! Вы подключили бота @{bot_username}"
+msgstr "👏 Everything worked out! You've connected the bot @{bot_username}"
+
+#: core/main/message_bank.py:15
+msgid ""
+"▪️ <b>Настройки бота</b> ▪️\n"
+"\n"
+"Дата добавления: <b>{created_at}</b>"
+msgstr ""
+"▪️ <b>Bot settings</b> ▪️\n"
+"\n"
+"Date added: <b>{created_at}</b>"
+
+#: core/main/message_bank.py:18
+msgid ""
+"🔸 <b>Наслаждайтесь бесплатным использованием сервиса!</b>\n"
+"\n"
+"Будем благодарны за обратную связь: делитесь с нами своим опытом работы с"
+" ботом, чтобы мы могли стать еще лучше."
+msgstr ""
+"🔸 <b>Enjoy using this service for free!</b>\n"
+"\n"
+"We would appreciate your feedback: share your experience with us to help "
+"us become even better."
+
+#: core/main/message_bank.py:22
+msgid ""
+"Вы оплачиваете тариф: <b>{subscription_name}</b>\n"
+"\n"
+"Совет: выбирайте более длительную подписку, чтобы снизить стоимость "
+"одного месяца."
+msgstr ""
+"You are paying for tariff: <b>{subscription_name}</b>\n"
+"\n"
+"Tip: choose a longer-term teriff to reduce the cost of one month."
+
+#: core/main/message_bank.py:26
+msgid "вкл."
+msgstr "on"
+
+#: core/main/message_bank.py:29
+msgid "выкл."
+msgstr "off"
+
+#: core/main/message_bank.py:32
+msgid "включена"
+msgstr "on"
+
+#: core/main/message_bank.py:35
+#: core/main/templates/captcha_when_to_send_menu.html:1
+msgid "выключена"
+msgstr "off"
+
+#: core/main/message_bank.py:38
+msgid "Подтвердите запуск анализа."
+msgstr "Confirm start of the analysis"
+
+#: core/main/message_bank.py:41
+msgid ""
+"Вы уверены, что хотите почистить мертвых пользователей и обновить "
+"статистику?"
+msgstr "Are you sure you want to clean up dead users and update the statistics?"
+
+#: core/main/message_bank.py:44
+msgid "Статистика мертвых пользователей обновлена."
+msgstr "Statistics of dead users has been updated"
+
+#: core/main/message_bank.py:47
+msgid "Статистика обновлена!"
+msgstr "Statistics updated!"
+
+#: core/main/message_bank.py:50
+msgid "Клавиатура обновлена."
+msgstr "Keyboard updated."
+
+#: core/main/message_bank.py:53
+msgid "Обновлен часовой пояс."
+msgstr "Timezone updated."
+
+#: core/main/message_bank.py:56
+msgid "Обновлены часы приема."
+msgstr "Reception hours updated."
+
+#: core/main/message_bank.py:59
+msgid "Обновлена задержка приема."
+msgstr "Approval delay updated."
+
+#: core/main/message_bank.py:62
+msgid "Данный инвойс уже был успешно оплачен."
+msgstr "This invoice has already been successfully paid."
+
+#: core/main/message_bank.py:65
+msgid "<b>Выберите бота:</b>"
+msgstr "<b>Choose bot:</b>"
+
+#: core/main/message_bank.py:68
+msgid ""
+"Пришлите название нового креатива.\n"
+"\n"
+"⚠ Совет: выбирайте короткое название, которое поможет вам быстро найти "
+"нужный креатив."
+msgstr ""
+"Send the name of a new creative.\n"
+"\n"
+"⚠ Tip: choose a short name that will help you quickly find the desired "
+"creative."
+
+#: core/main/message_bank.py:72
+msgid "Пришлите название текстовым сообщением."
+msgstr "Send the name as a text message"
+
+#: core/main/message_bank.py:75
+msgid ""
+"Теперь отправьте пост для сохранения в креативах. Это может быть текст, "
+"картинка, видео, гифка, стикер или уже готовая публикация из другого "
+"источника."
+msgstr ""
+"Now send a post to save in creatives. It can be text, image, video, gif, "
+"sticker, or a ready publication from another source."
+
+#: core/main/message_bank.py:79
+msgid "Что нужно сделать с альбомом?"
+msgstr "What to do with the album?"
+
+#: core/main/message_bank.py:82
+msgid "Создание креатива отменено."
+msgstr "Creative creation canceled."
+
+#: core/main/message_bank.py:85
+msgid "Создание приветствия отменено."
+msgstr "Greeting creation canceled."
+
+#: core/main/message_bank.py:88
+msgid "Редактирование приветствия отменено."
+msgstr "Greeting edition canceled."
+
+#: core/main/message_bank.py:91
+msgid "Редактирование рассылки отменено."
+msgstr "Mailing edition canceled."
+
+#: core/main/message_bank.py:94
+msgid "Рассылка успешно изменена."
+msgstr "Mailing successfully changed."
+
+#: core/main/message_bank.py:97
+msgid "Создание рассылки отменено."
+msgstr "Mailing creation canceled."
+
+#: core/main/message_bank.py:100
+msgid "Креатив для бота {bot_name} сохранен."
+msgstr "Creative for bot {bot_name} has been saved."
+
+#: core/main/message_bank.py:103
+msgid "Приветствие для бота {bot_name} успешно создано."
+msgstr "Greeting for bot {bot_name} has been created."
+
+#: core/main/message_bank.py:106
+msgid "Приветствие для бота {bot_name} успешно обновлено."
+msgstr "Greeting for bot {bot_name} has been updated."
+
+#: core/main/message_bank.py:109
+msgid "Вы достигли лимита приветствий для бота {bot_name} в {allowed_num} шт."
+msgstr ""
+"You have reached the limit of greetings for the bot {bot_name} which is "
+"{allowed_num} pcs."
+
+#: core/main/message_bank.py:112
+msgid "Отправьте боту исправленный текст."
+msgstr "Send the corrected text."
+
+#: core/main/message_bank.py:115
+msgid "Пришлите описание текстовым сообщением"
+msgstr "Send the description as a text message"
+
+#: core/main/message_bank.py:118
+msgid "Отправьте боту фото, анимацию, видео или ссылку для закрепления в превью."
+msgstr "Send a photo, animation, video, or link to pin in the preview."
+
+#: core/main/message_bank.py:121
+msgid "У вас нет доступных ссылок для замены."
+msgstr "You don't have any available links for replacement."
+
+#: core/main/message_bank.py:124
+msgid "Выберите ссылки, которые хотите заменить на новые."
+msgstr "Select the links you want to replace with new ones."
+
+#: core/main/message_bank.py:127
+msgid "Размер медиа-файла не должен превышать 20 Мб."
+msgstr "Media file size should not exceed 20 MB."
+
+#: core/main/message_bank.py:130
+msgid ""
+"Текущая ссылка: <a href=\"{link}\">{link_name}</a>\n"
+"Пришлите новую ссылку."
+msgstr ""
+"Current link: <a href=\"{link}\">{link_name}</a>\n"
+"Send the new link."
+
+#: core/main/message_bank.py:133
+msgid "Пришлите новую ссылку, которая заменит все текущие ссылки в посте."
+msgstr "Send a new link that will replace all current links in the post."
+
+#: core/main/message_bank.py:136
+msgid ""
+"Текущая ссылка: <a href=\"{link}\">{link_name}</a>\n"
+"Выберите ссылки, которые хотите заменить на новые, и пришлите новую "
+"ссылку."
+msgstr ""
+"Current link: <a href=\"{link}\">{link_name}</a>\n"
+"Select the links you want to replace with new ones and send the new link."
+
+#: core/main/message_bank.py:140 core/main/message_bank.py:715
+msgid ""
+"✘ Неверный формат.\n"
+"\n"
+"Попробуйте прислать ссылку еще раз. Вставьте саму ссылку без лишнего "
+"текста."
+msgstr ""
+"✘ Invalid format.\n"
+"\n"
+"Try sending the link again. Paste the link itself without extra text."
+
+#: core/main/message_bank.py:143
+msgid ""
+"✘ Неверный формат.\n"
+"\n"
+"Попробуйте прислать email еще раз."
+msgstr ""
+"✘ Invalid format.\n"
+"\n"
+"Try sending the email again."
+
+#: core/main/message_bank.py:146 core/main/message_bank.py:149
+msgid ""
+"✘ Неверный формат.\n"
+"\n"
+"Попробуйте прислать время еще раз. Следуйте формату, указанному в "
+"предыдущем сообщении."
+msgstr ""
+"✘ Invalid format.\n"
+"\n"
+"Try sending the time again. Follow the format specified in the previous "
+"message."
+
+#: core/main/message_bank.py:152
+msgid ""
+"Такая клавиатура не может быть отправлена. Следуйте формату, указанному в"
+" предыдущем сообщении."
+msgstr ""
+"Such keyboard cannot be sent. Follow the format specified in the previous"
+" message."
+
+#: core/main/message_bank.py:155
+msgid "Отправьте боту описание к вашему медиа."
+msgstr "Send the description to your media"
+
+#: core/main/message_bank.py:158
+msgid "Неподходящий формат! Отправьте видео, изображение или документ!"
+msgstr "Invalid format! Send a photo, video or document!"
+
+#: core/main/message_bank.py:161
+msgid "Отправьте боту новую медиа."
+msgstr "Send a new media"
+
+#: core/main/message_bank.py:164
+msgid "↑ Креатив находится над этим сообщением ↑"
+msgstr "↑ Creative is above this message ↑"
+
+#: core/main/message_bank.py:167
+msgid "↑ Приветствие находится над этим сообщением ↑"
+msgstr "↑ Greeting is above this message ↑"
+
+#: core/main/message_bank.py:170
+msgid "↑ Рассылка находится над этим сообщением ↑"
+msgstr "↑ Mailing is above this message ↑"
+
+#: core/main/message_bank.py:173
+msgid "Креатив был удален."
+msgstr "Creative has been deleted."
+
+#: core/main/message_bank.py:176
+msgid "Приветствие было удалено."
+msgstr "Greeting has been deleted."
+
+#: core/main/message_bank.py:179
+msgid "Введите новое название креатива."
+msgstr "Enter a new name for the creative."
+
+#: core/main/message_bank.py:182
+msgid "Введите новое название приветствия."
+msgstr "Enter a new name for the greeting."
+
+#: core/main/message_bank.py:185
+msgid "Название креатива было успешно изменено."
+msgstr "Creative name has been changed."
+
+#: core/main/message_bank.py:188
+msgid "Название приветствия было успешно изменено."
+msgstr "Greeting name has been changed."
+
+#: core/main/message_bank.py:191
+msgid ""
+"Данный функционал находится в разработке.\n"
+"Следите за новостями."
+msgstr ""
+"This functionality is under development.\n"
+"Stay tuned for updates."
+
+#: core/main/message_bank.py:194
+msgid "Выберите ботов для которых вы хотите скопировать этот креатив."
+msgstr "Choose the bots for which you want to copy this creative."
+
+#: core/main/message_bank.py:197
+msgid "Выберите ботов для которых вы хотите скопировать чистку."
+msgstr "Choose the bots for which you want to copy this cleaning."
+
+#: core/main/message_bank.py:200
+msgid "Выберите ботов для которых вы хотите скопировать приветствие."
+msgstr "Choose the bots for which you want to copy this greeting."
+
+#: core/main/message_bank.py:203
+msgid "Выберите ботов для которых вы хотите скопировать рассылку."
+msgstr "Choose the bots for which you want to copy this mailing."
+
+#: core/main/message_bank.py:206
+msgid "Вы не подключили других ботов."
+msgstr "You haven't added any other bots."
+
+#: core/main/message_bank.py:209
+msgid "Вы не подключили других ботов с подпиской Prime и выше."
+msgstr "You haven't added any other bots with Prime and higher."
+
+#: core/main/message_bank.py:212
+msgid "Креатив скопировано."
+msgstr "Creative has been copied."
+
+#: core/main/message_bank.py:215
+msgid "Приветствие скопировано в бота {bot_name}."
+msgstr "Greeting has been copied to bot {bot_name}."
+
+#: core/main/message_bank.py:218
+msgid "Рассылка скопирована."
+msgstr "Mailing has been copied."
+
+#: core/main/message_bank.py:221
+msgid "Чистка скопирована."
+msgstr "Cleaning has been copied."
+
+#: core/main/message_bank.py:224
+msgid "Не удалось скопировать приветствие в бота {bot_name}."
+msgstr "Failed to copy the greeting to bot {bot_name}."
+
+#: core/main/message_bank.py:227
+msgid ""
+"Отправьте линк (ссылку) канала, где подключен этот бот, или  перешлите "
+"любое сообщение из вашего канала."
+msgstr ""
+"Send the link to channel where this bot is added, or forward any message "
+"from your channel."
+
+#: core/main/message_bank.py:230
+msgid ""
+"✘ Бот @{bot_name} не найден в числе администраторов.\n"
+"\n"
+"Проверьте правильно ли добавлен бот в канал/группу и попробуйте прислать "
+"пост еще раз."
+msgstr ""
+"✘ Bot @{bot_name} wasn't found in channel's administrators.\n"
+"\n"
+"Please check if the bot was added correctly to channel/group and try to "
+"send the post again."
+
+#: core/main/message_bank.py:234
+msgid "👏🏾 Все получилось! Вы добавили канал <b>{channel_name}</b>"
+msgstr "👏🏾 Great job! You have added the channel <b>{channel_name}</b>."
+
+#: core/main/message_bank.py:237
+msgid ""
+"Пришлите сообщение для новой капчи. Это может быть текст, картинка, видео"
+" или гифка.\n"
+"\n"
+"Внимание: новая капча заменит предыдущую."
+msgstr ""
+"Please send the message for a new captcha. It can be text, image, video "
+"or gif.\n"
+"\n"
+"Note: New captcha will replace the previous one.."
+
+#: core/main/message_bank.py:241
+msgid "🧩 Добавлена новая капча."
+msgstr "🧩 Добавлена новая капча."
+
+#: core/main/message_bank.py:244
+msgid "🧩 Капча успешно обновлена."
+msgstr "🧩 New captcha has been added."
+
+#: core/main/message_bank.py:247
+msgid "Функция будет доступна после отправки."
+msgstr "This function will be available after sending."
+
+#: core/main/message_bank.py:250
+msgid ""
+"Выберите номер приветствия, после которого должна прийти капча.\n"
+"\n"
+"Если количество приветствий меньше зазначеного номера, капча будет "
+"отправлена после последнего существующего приветственного сообщения."
+msgstr ""
+"Choose the greeting number after which the captcha should come.\n"
+"\n"
+"If the number of greetings is less than the specified number, the captcha"
+" will be sent after the last existing greeting message."
+
+#: core/main/message_bank.py:255
+msgid ""
+"Пришлите название нового приветствия.\n"
+"\n"
+"Совет: выбирайте короткое название, которое поможет вам быстро найти "
+"нужное приветствие."
+msgstr ""
+"Send the title for a new greeting.\n"
+"\n"
+"Tip: Choose a short name that will help you quickly find the desired "
+"greeting."
+
+#: core/main/message_bank.py:259
+msgid ""
+"Теперь отправьте приветственное сообщение. Вы можете создать приветствие "
+"с нуля или переслать готовый пост.\n"
+"Также вы можете выбрать готовую публикацию с ваших креативов, нажав на "
+"креатив и выбрав функцию \"Использовать\"."
+msgstr ""
+"Now send a message for greeting. You can create a greeting from scratch "
+"or forward a ready-made post.\n"
+"You can also choose a ready publication from your creatives by clicking "
+"on the creative and selecting the \"Использовать\" function."
+
+#: core/main/message_bank.py:264
+msgid ""
+"Теперь отправьте сообщение для рассылки. Вы можете создать рассылку с "
+"нуля или переслать готовый пост.\n"
+"Также вы можете выбрать готовую публикацию с ваших креативов, нажав на "
+"креатив и выбрав функцию \"Использовать\"."
+msgstr ""
+"Now send a message for mailing. You can create a mailing from scratch or "
+"forward a ready-made post.\n"
+"You can also choose a ready publication from your creatives by clicking "
+"on the creative and selecting the \"Использовать\" function."
+
+#: core/main/message_bank.py:269
+msgid "Вы не создали ни одного креатива."
+msgstr "You haven't created any creatives yet."
+
+#: core/main/message_bank.py:272
+msgid "Выберите креатив для приветствия."
+msgstr "Choose the creative for greeting."
+
+#: core/main/message_bank.py:275
+msgid "Выберите креатив для рассылки."
+msgstr "Choose the creative for mailing."
+
+#: core/main/message_bank.py:278
+msgid ""
+"Выберите время задержки перед отправкой приветствия. Вы также можете "
+"ввести свое время в этом окне.\n"
+"\n"
+"⌘ Формат может быть указан на любом языке:\n"
+"45s\n"
+"15m\n"
+"2h"
+msgstr ""
+"Choose the delay time before sending the greeting. You can also enter "
+"your own time in this window.\n"
+"\n"
+"⌘ Format can be specified in any language:\n"
+"45s\n"
+"15m\n"
+"2h"
+
+#: core/main/message_bank.py:282
+msgid ""
+"Выберите время через которое должна произойти чистка приветствия после "
+"его отправки. Вы также можете ввести свое время в этом окне.\n"
+"\n"
+"⌘ Формат может быть указан на любом языке:\n"
+"45s\n"
+"15m\n"
+"2h"
+msgstr ""
+"Choose the time after which the greeting should be cleaned once it is "
+"sent. You can also enter your own time in this window.\n"
+"\n"
+"⌘ Format can be specified in any language:\n"
+"45s\n"
+"15m\n"
+"2h"
+
+#: core/main/message_bank.py:287
+msgid ""
+"Выберите время через которое должна произойти чистка рассылки после ее "
+"отправки. Вы также можете ввести свое время в этом окне.\n"
+"\n"
+"⌘ Формат может быть указан на любом языке:\n"
+"45s\n"
+"15m\n"
+"2h"
+msgstr ""
+"Choose the time after which the mailing should be cleaned once it is "
+"sent. You can also enter your own time in this window.\n"
+"\n"
+"⌘ Format can be specified in any language:\n"
+"45s\n"
+"15m\n"
+"2h"
+
+#: core/main/message_bank.py:292
+msgid "с"
+msgstr "s"
+
+#: core/main/message_bank.py:295
+msgid "мин"
+msgstr "min"
+
+#: core/main/message_bank.py:298
+msgid "ч"
+msgstr "h"
+
+#: core/main/message_bank.py:301
+msgid "Максимальное время — 24 часа."
+msgstr "Maximum time is 24 hours."
+
+#: core/main/message_bank.py:304
+msgid "Максимальное время — 1 час."
+msgstr "Maximum time is 1 hour."
+
+#: core/main/message_bank.py:307
+msgid "Выберите время на протяжении которого заявка считается повторной."
+msgstr "Choose the time during which a request is considered as a repeated."
+
+#: core/main/message_bank.py:310
+msgid ""
+"👏 Все получилось! Вы подключили бота @{bot_username} в канал <a "
+"href=\"{channel_link}\">{channel_title}</a>."
+msgstr ""
+"👏 Everything worked out! You've connected bot @{bot_username} to channel "
+"<a href=\"{channel_link}\">{channel_title}</a>."
+
+#: core/main/message_bank.py:314
+msgid "Запустить рассылку сейчас или запланировать на будущее?"
+msgstr "Start mailing now or schedule it for the future?"
+
+#: core/main/message_bank.py:317
+msgid "Запустить чистку сейчас или запланировать на будущее?"
+msgstr "Start cleaning now or schedule it for the future?"
+
+#: core/main/message_bank.py:320
+msgid "Подтвердите запуск рассылки."
+msgstr "Confirm start of the mailing."
+
+#: core/main/message_bank.py:323
+msgid "Подтвердите запуск чистки."
+msgstr "Confirm start of the cleaning."
+
+#: core/main/message_bank.py:326
+msgid "Нельзя запланировать рассылку на прошлое."
+msgstr "You cannot schedule the mailing for the past."
+
+#: core/main/message_bank.py:329
+msgid "Нельзя запланировать чистку на прошлое."
+msgstr "You cannot schedule the cleaning for the past."
+
+#: core/main/message_bank.py:332
+msgid "Нельзя запланировать прием заявок на прошлое."
+msgstr "You cannot schedule the request approval for the past."
+
+#: core/main/message_bank.py:335
+msgid ""
+"❗️ Не могу разобрать.\n"
+"Введите дату и время в одном из форматов:\n"
+"\n"
+"<pre>12\n"
+"12:42\n"
+"12 42\n"
+"12:42 16.10\n"
+"12 42 16 10\n"
+"12:42 16.10.2023</pre>"
+msgstr ""
+"❗️ Can't understand what's written.\n"
+"Enter the date and time in one of the formats:\n"
+"\n"
+"<pre>12\n"
+"12:42\n"
+"12 42\n"
+"12:42 16.10\n"
+"12 42 16 10\n"
+"12:42 16.10.2023</pre>"
+
+#: core/main/message_bank.py:339
+msgid ""
+"❗️ Не могу разобрать.\n"
+"Введите дату и время в одном из форматов:\n"
+"\n"
+"<pre>12\n"
+"12:42\n"
+"12 42\n"
+"</pre>"
+msgstr ""
+"❗️ Can't understand what's written.\n"
+"Enter the date and time in one of the formats:\n"
+"\n"
+"<pre>12\n"
+"12:42\n"
+"12 42\n"
+"</pre>"
+
+#: core/main/message_bank.py:343
+msgid ""
+"❗️ Выбранное время уже прошло. Вы ввели:\n"
+"<i>{error_code}</i>\n"
+"Текущее время:\n"
+"<i>{represent_now}</i>\n"
+"\n"
+"Пожалуйста, введите другое время."
+msgstr ""
+"❗️ Selected time has already passed. You entered:\n"
+"<i>{error_code}</i>\n"
+"Current time:\n"
+"<i>{represent_now}</i>\n"
+"\n"
+"Please enter different time."
+
+#: core/main/message_bank.py:350
+msgid "Запланировать рассылку на <b>{represent_date}</b>?"
+msgstr "Schedule the mailing for <b>{represent_date}</b>?"
+
+#: core/main/message_bank.py:354
+msgid "Запланировать чистку на <b>{represent_date}</b>?"
+msgstr "Schedule the cleaning for <b>{represent_date}</b>?"
+
+#: core/main/message_bank.py:358
+msgid "Запланировать прием заявок на <b>{represent_date}</b>?"
+msgstr "Schedule the request approval for <b>{represent_date}</b>?"
+
+#: core/main/message_bank.py:362
+msgid "Запланировать регулярную чистку <b>{day} на {represent_date}</b>?"
+msgstr "Schedule the regular cleaning for <b>{day} on {represent_date}</b>?"
+
+#: core/main/message_bank.py:366
+msgid ""
+"Доступные виды чистки:\n"
+"\n"
+"▪️ глобальная — чистка всех сообщений отправленных ботом;\n"
+"▪️ чистка отправленных приветствий;\n"
+"▪️ чистка сообщений рассылки.\n"
+"\n"
+"Внимание: технически возможно удалить сообщения только за последние 48 "
+"часов."
+msgstr ""
+"Available types of cleaning:\n"
+"\n"
+"▪️ global — cleaning of all messages sent by the bot;\n"
+"▪️ cleaning of sent greetings;\n"
+"▪️ cleaning of mailing messages.\n"
+"\n"
+"Note: technically, it is possible to delete messages only within the last"
+" 48 hours."
+
+#: core/main/message_bank.py:373
+msgid ""
+"Вы можете настроить автоматическую глобальную чистку, которая будет "
+"запускаться в определенное время. Такая чистка может быть запущена каждые"
+" 24 часа (каждый день) или каждые 48 часов (через день).\n"
+"\n"
+"Выберите интервал и введите время запуска автоматической чистки.\n"
+"\n"
+"⌘ Формат:\n"
+"18\n"
+"18 01"
+msgstr ""
+"You can configure automatic global cleaning, which will start at a "
+"specific time. This cleaning can be scheduled every 24 hours (daily) or "
+"every 48 hours (every other day).\n"
+"\n"
+"Select the interval and enter time for the automatic cleaning.\n"
+"\n"
+"⌘ Format:\n"
+"18\n"
+"18 01"
+
+#: core/main/message_bank.py:379
+msgid ""
+"Введите время приема в вашем часовом поясе ({timezone}). Сменить дату  "
+"можно с помощью кнопок навигации или отправив ее вместе со временем.\n"
+"\n"
+"⌘ Формат:\n"
+"18 01\n"
+"18:01 16 8\n"
+"18 01 16.8.2020\n"
+"18 01 16 8 2020"
+msgstr ""
+"Enter the reception time in your time zone ({timezone}). You can change "
+"the date using navigation buttons or by sending it together with the "
+"time.\n"
+"\n"
+"⌘ Format:\n"
+"18 01\n"
+"18:01 16 8\n"
+"18 01 16.8.2020\n"
+"18 01 16 8 2020"
+
+#: core/main/message_bank.py:388
+msgid ""
+"Вы уверены что хотите удалить <b>{channel_name}</b> из сервиса Nova?\n"
+"\n"
+"Внимание: это действие не удаляет бота из канала."
+msgstr ""
+"Are you sure you want to remove <b>{channel_name}</b> from Nova service?\n"
+"\n"
+"Note: This action does not remove the bot from the channel."
+
+#: core/main/message_bank.py:392
+msgid ""
+"Введите время в формате <b>18:01</b> или <b>18 01</b> для добавления его "
+"в расписание."
+msgstr ""
+"Enter the time in format <b>18:01</b> or <b>18 01</b> to add it to the "
+"schedule."
+
+#: core/main/message_bank.py:395
+msgid ""
+"Введите время для настройки регулярного приема.\n"
+"\n"
+"⌘ Формат:\n"
+"18\n"
+"18 01"
+msgstr ""
+"Enter the time to set up regular request approval.\n"
+"\n"
+"⌘ Format:\n"
+"18\n"
+"18 01"
+
+#: core/main/message_bank.py:399
+msgid ""
+"Выберите функцию, для которой вы создаете расписание, и введите время.\n"
+"\n"
+"⌘ Формат:\n"
+"18\n"
+"18 01"
+msgstr ""
+"Choose the function for which you are creating schedule and enter the "
+"time.\n"
+"\n"
+"⌘ Format:\n"
+"18\n"
+"18 01"
+
+#: core/main/message_bank.py:403
+msgid "Расписание пустое!"
+msgstr "Schedule is empty!"
+
+#: core/main/message_bank.py:406
+msgid ""
+"✅ Расписание выгружено. Его можно отредактировать вручную и сделать "
+"импорт в другие боты."
+msgstr ""
+"✅ Schedule has been exported. You can edit it manually and import it into"
+" other bots."
+
+#: core/main/message_bank.py:409
+msgid ""
+"Выберите количество подписчиков, которых вы хотите принимать в канал за "
+"один прием. Вы можете ввести собственное число в этом окне.\n"
+"\n"
+"Эти настройки будут применены ко всем приемам на этом канале."
+msgstr ""
+"Choose the number of subscribers you want to accept into channel inone "
+"approval. You can enter your own number in this window.\n"
+"\n"
+"These settings will apply to all requests approvals on this channel."
+
+#: core/main/message_bank.py:414
+msgid ""
+"Выберите количество подписчиков, которых вы хотите принимать в канал за "
+"один прием. Вы можете ввести собственное число в этом окне.\n"
+"\n"
+msgstr ""
+"Choose the number of subscribers you want to accept into channel in one "
+"approval. You can enter your own number in this window.\n"
+"\n"
+
+#: core/main/message_bank.py:418
+msgid ""
+"✘ Неверный формат.\n"
+"\n"
+"Пришлите целое число."
+msgstr ""
+"✘ Invalid format.\n"
+"\n"
+"Please send an integer number."
+
+#: core/main/message_bank.py:421
+msgid "Подтвердите что вы человек."
+msgstr "Confirm you are a human."
+
+#: core/main/message_bank.py:424
+msgid "Обработка заявок сейчас или запланировать прием заявок на будущее?"
+msgstr "Process requests now or schedule request approval for the future?"
+
+#: core/main/message_bank.py:427
+msgid ""
+"Текущий автоприем: <b>{current_auto_accept}</b>\n"
+"Часы приема: <b>{business_hours}</b>\n"
+"\n"
+"Доступные виды автоприема:\n"
+"\n"
+"▪️ после подачи заявки;\n"
+"▪️ после взаимодействия с капчей;\n"
+"▪️ отложенный прием после заявки (задержка);\n"
+"▪️ отклонять все входящие заявки."
+msgstr ""
+"Current auto accept: <b>{current_auto_accept}</b>\n"
+"Reception time: <b>{business_hours}</b>\n"
+"\n"
+"Available auto accept types:\n"
+"\n"
+"▪️ after submitting a request;\n"
+"▪️ after interacting with a captcha;\n"
+"▪️ delayed acceptance after a request;\n"
+"▪️ reject all incoming requests."
+
+#: core/main/message_bank.py:436
+msgid ""
+"Выберите интервал часов работы функции автоматического приема.\n"
+"\n"
+"🔸 — автоприем включен\n"
+"\n"
+"Если вы хотите чтобы заявки принимались в любое время, выберите опцию "
+"<i>Все интервалы</i>."
+msgstr ""
+"Choose the interval for the auto-accept requests function.\n"
+"\n"
+"🔸 — auto-accept is enabled\n"
+"\n"
+"If you want requests to be accepted at any time, choose the option <i>All"
+" intervals</i>."
+
+#: core/main/message_bank.py:441
+msgid ""
+"Выберите время через которое принять заявку после подачи. Вы также можете"
+" ввести свое время в этом окне.\n"
+"\n"
+"⌘  Формат может быть указан на любом языке:\n"
+"45s\n"
+"15m\n"
+"1h"
+msgstr ""
+"Choose the time interval for approving a request once it is submitted. "
+"You can also enter your own time in this window.\n"
+"\n"
+"⌘  Format can be specified in any language:\n"
+"45s\n"
+"15m\n"
+"1h"
+
+#: core/main/message_bank.py:448
+msgid ""
+"<a href=\"{link}\">{channel_name}</a>\n"
+"\n"
+"Время приема: <b>{date_accept}</b>"
+msgstr ""
+"<a href=\"{link}\">{channel_name}</a>\n"
+"\n"
+"Reception time: <b>{date_accept}</b>"
+
+#: core/main/message_bank.py:451
+msgid "Максимальное количество регулярных приемов — {max_count_regular_accept}."
+msgstr ""
+"Maximum number of regular requests approvals is "
+"{max_count_regular_accept}."
+
+#: core/main/message_bank.py:454
+msgid ""
+"Принимать заявки на канале <a href=\"{link}\">{channel_name}</a> "
+"регулярно каждый {date_accept}?"
+msgstr ""
+"Approve pending requests on channel <a href=\"{link}\">{channel_name}</a>"
+" regularly every {date_accept}?"
+
+#: core/main/message_bank.py:457
+msgid ""
+"На текущее время уже организован регулярный прием.\n"
+"Пожалуйста, выберите другое время."
+msgstr ""
+"There is a regular approval already scheduled for this time.\n"
+"Please choose different time."
+
+#: core/main/message_bank.py:461
+msgid ""
+"🏎 Выберите скорость обработки заявок в минуту.\n"
+"\n"
+"⚠️ Это экспериментальная функция.\n"
+"Мы намеренно ограничили максимальную скорость обработки во избежание "
+"возможных блокировок со стороны сервиса Telegram."
+msgstr ""
+"🏎 Choose the processing speed for requests approval per minute.\n"
+"\n"
+"⚠️ This is an experimental feature.\n"
+"We intentionally limit the maximum processing speed to avoid possible "
+"blocks from the Telegram service."
+
+#: core/main/message_bank.py:467
+msgid ""
+"Задание на обработку заявок поставлено в очередь. Вы получите сообщение о"
+" выполнении."
+msgstr ""
+"The task for processing requests has been queued. You will receive a "
+"message upon completion."
+
+#: core/main/message_bank.py:470
+msgid ""
+"⚠️ Это действие нельзя отменить.\n"
+"Если вы уверены, что в канале не осталось непринятых заявок, Вы можете "
+"обнулить счетчик."
+msgstr ""
+"⚠️ This action cannot be undone.\n"
+"If you are sure that there are no pending requests in the channel, you "
+"can reset the counter."
+
+#: core/main/message_bank.py:474
+msgid "Выберите тип приветствий для изменения порядка."
+msgstr "Choose the type of greetings to change the order."
+
+#: core/main/message_bank.py:477
+msgid ""
+"Выберите приветствие порядок которого хотите изменить. После этого, "
+"воспользуйтесь кнопками вверх и вниз или выберите два приветствия чтобы "
+"поменять их местами."
+msgstr ""
+"Select the greeting which order you want to change. After that, use the "
+"up and down buttons or select two greetings to swap their positions."
+
+#: core/main/message_bank.py:481
+msgid "Создано только {count_greetings} приветствий этого типа."
+msgstr "Only {count_greetings} greetings of this type have been created."
+
+#: core/main/message_bank.py:484
+msgid "📢 Рассылка скоро начнется!"
+msgstr "📢 Mailing will start soon!"
+
+#: core/main/message_bank.py:487
+msgid "📢 Вы успешно запланировали рассылку в {date}!"
+msgstr "📢 You have successfully scheduled mailing on {date}!"
+
+#: core/main/message_bank.py:490
+msgid "🧹 Чистка скоро начнется!"
+msgstr "🧹 Cleaning will start soon!"
+
+#: core/main/message_bank.py:493
+msgid "🧹 Вы успешно запланировали чистку в {date}!"
+msgstr "🧹 You have successfully scheduled cleaning on {date}!"
+
+#: core/main/message_bank.py:496
+msgid "🧹 Регулярная чистка добавлена!"
+msgstr "🧹 Regular cleaning has been added!"
+
+#: core/main/message_bank.py:499
+msgid "Текущие настройки автоматической глобальной чистки: <b>{day} на {time}</b>"
+msgstr "Current settings of automatic global cleaning: <b>{day} at {time}</b>"
+
+#: core/main/message_bank.py:502
+msgid "Вы уверены, что хотите удалить регулярную чистку?"
+msgstr "Are you sure you want to delete the regular cleaning?"
+
+#: core/main/message_bank.py:505
+msgid "Регулярная чистка успешено удалена."
+msgstr "Regular cleaning has been deleted."
+
+#: core/main/message_bank.py:508
+msgid ""
+"🕹️ Вы успешно запланировали массовый прием для канала {channel_name} в "
+"{date}!"
+msgstr ""
+"🕹️ You have successfully scheduled a bulk requests approval for channel "
+"{channel_name} on {date}!"
+
+#: core/main/message_bank.py:511
+msgid "🕹️ Массовый прием скоро начнется!"
+msgstr "🕹️ Bulk request approval will start soon!"
+
+#: core/main/message_bank.py:514
+msgid "🕹️ Регулярный массовый прием добавлен!"
+msgstr "🕹️ Regular bulk request approval has been added!"
+
+#: core/main/message_bank.py:517
+msgid ""
+"В этом разделе вы можете настроить расписание рассылок и чисток, чтобы "
+"планировать работу в один клик."
+msgstr ""
+"In this section, you can configure schedules for mailings and cleanings "
+"to plan your work in one click."
+
+#: core/main/message_bank.py:520
+msgid ""
+"Выбранный день - <b>{weekday}</b>.\n"
+"\n"
+"Добавьте конкретное время.\n"
+"\n"
+"Внимание: рассылка, чистка и прием заявок не могут быть запланированы на "
+"одно время."
+msgstr ""
+"Selected day - <b>{weekday}</b>.\n"
+"\n"
+"Add a specific time.\n"
+"\n"
+"Note: mailings, cleanings, and bulk request approvals cannot be scheduled"
+" for the same time."
+
+#: core/main/message_bank.py:524
+msgid "⚠️ Не могу разобрать сообщение, проверьте формат."
+msgstr "⚠️ Unable to understand the message, please check the format."
+
+#: core/main/message_bank.py:527
+msgid ""
+"Вы уверены, что хотите очистить расписание на {decweekday} для бота "
+"@{bot_name}?"
+msgstr ""
+"Are you sure you want to clear the schedule for {decweekday} for bot "
+"@{bot_name}?"
+
+#: core/main/message_bank.py:531
+msgid ""
+"Если ваши рассылки всегда выходят с одинаковым интервалом, то здесь вы "
+"можете настроить график рассылок сразу на весь день.\n"
+"\n"
+"Отправьте время, в которое должна запуститься первая рассылка, в формате "
+"<b>10:01</b> или <b>10 01</b>."
+msgstr ""
+"If your mailings always have the same interval, here you can set up a "
+"schedule for mailings for the whole day at once.\n"
+"\n"
+"Send the time when the first mailing should start, in format <b>10:01</b>"
+" or <b>10 01</b>."
+
+#: core/main/message_bank.py:536
+msgid ""
+"Принято! Отправьте время, в которое должен выйти последний пост, в "
+"формате <b>21:01</b> или <b>21 01</b>."
+msgstr ""
+"Accepted! Send the time when the last mailing should start, in format "
+"<b>21:01</b> or <b>21 01</b>."
+
+#: core/main/message_bank.py:540
+msgid ""
+"Неверный формат или время окончания рассылки равно или меньше времени "
+"начала.\n"
+"\n"
+" Введите время в формате <b>18:01</b> или <b>18 01</b>."
+msgstr ""
+"Invalid format or the end time of mailing is equal to or earlier than the"
+" start time.\n"
+"\n"
+" Enter the time in format <b>18:01</b> or <b>18 01</b>."
+
+#: core/main/message_bank.py:544
+msgid ""
+"Отлично! Теперь отправьте интервал между рассылками в минутах.\n"
+"\n"
+"Например: 60"
+msgstr ""
+"Great! Now send the interval between mailings in minutes.\n"
+"\n"
+"Example: 60"
+
+#: core/main/message_bank.py:547
+msgid ""
+"Отправьте интервал <u>в минутах</u> одним числом.\n"
+"Минимальный интервал: 3 минуты.\n"
+"\n"
+"Например: 15"
+msgstr ""
+"Send the interval <u>in minutes</u> as a single number.\n"
+"Minimum interval: 3 minutes.\n"
+"\n"
+"Example: 15"
+
+#: core/main/message_bank.py:552
+msgid ""
+"Время: <b>{date}</b>\n"
+"Тип: <b>{time_type}</b>\n"
+"\n"
+"Вы можете изменить функцию или удалить время с помощью кнопок ниже."
+msgstr ""
+"Time: <b>{date}</b>\n"
+"Type: <b>{time_type}</b>\n"
+"\n"
+"You can change the function or delete the time using the buttons below."
+
+#: core/main/message_bank.py:557
+msgid "Сначала настройте график расписания в разделе Настройки — 📅 Расписание."
+msgstr "First, set up the schedule in the Settings section — 📅 Schedule."
+
+#: core/main/message_bank.py:560
+msgid ""
+"В этом разделе вы можете просматривать и редактировать все "
+"запланированные рассылки, чистки и приемы заявок в своих проектах."
+msgstr ""
+"In this section, you can view and edit all scheduled mailings, cleanings,"
+" and bulk request approvals in your projects."
+
+#: core/main/message_bank.py:564
+msgid "Запланировано {count_mailings} рассылки."
+msgstr "Scheduled {count_mailings} mailings."
+
+#: core/main/message_bank.py:567
+msgid "Отсутствуют запланированные рассылки."
+msgstr "No scheduled mailings found."
+
+#: core/main/message_bank.py:570
+msgid "Отсутствуют запланированные чистки."
+msgstr "No scheduled cleanings found."
+
+#: core/main/message_bank.py:573
+msgid "Отсутствуют запланированные приемы заявок."
+msgstr "No scheduled request approvals found."
+
+#: core/main/message_bank.py:576
+msgid "Отсутствуют подключенные каналы."
+msgstr "No connected channels found."
+
+#: core/main/message_bank.py:579
+msgid "Выберите канал или все каналы для продолжения."
+msgstr "Select a channel or all channels to proceed."
+
+#: core/main/message_bank.py:582
+msgid "Тип чистки: <b>{cleaning_type}</b>"
+msgstr "Cleaning type: <b>{cleaning_type}</b>"
+
+#: core/main/message_bank.py:585
+msgid "Дата приема заявок не может быть изменена. Прием заявок уже состоялся."
+msgstr ""
+"Date for request approval cannot be changed. Requests approval has "
+"already happened."
+
+#: core/main/message_bank.py:588
+msgid "Дата чистки не может быть изменена. Чистка уже состоялась."
+msgstr "Date for cleaning cannot be changed. Cleaning has already happened."
+
+#: core/main/message_bank.py:591
+msgid "Дата рассылки не может быть изменена. Рассылка уже состоялась."
+msgstr "Date for mailing cannot be changed. Mailing has already happened."
+
+#: core/main/message_bank.py:594
+msgid "Вы уверены, что хотите удалить прием заявок?"
+msgstr "Are you sure you want to delete the request approval?"
+
+#: core/main/message_bank.py:597
+msgid "Вы уверены, что хотите удалить чистку?"
+msgstr "Are you sure you want to delete the cleaning?"
+
+#: core/main/message_bank.py:600
+msgid "Вы уверены, что хотите удалить рассылку?"
+msgstr "Are you sure you want to delete the mailing?"
+
+#: core/main/message_bank.py:603
+msgid "Вы уверены, что хотите запустить прием заявок прямо сейчас?"
+msgstr "Are you sure you want to start accepting pending requests right now?"
+
+#: core/main/message_bank.py:606
+msgid "Вы уверены, что хотите запустить чистку прямо сейчас?"
+msgstr "Are you sure you want to start cleaning right now?"
+
+#: core/main/message_bank.py:609
+msgid "Вы уверены, что хотите запустить рассылку прямо сейчас?"
+msgstr "Are you sure you want to start mailing right now?"
+
+#: core/main/message_bank.py:612
+msgid "Прием заявок удален."
+msgstr "Request approval has been deleted."
+
+#: core/main/message_bank.py:615
+msgid "Чистка удалена."
+msgstr "Cleaning has been deleted."
+
+#: core/main/message_bank.py:618
+msgid "Рассылка удалена."
+msgstr "Mailing has been deleted."
+
+#: core/main/message_bank.py:621
+msgid "Прием заявок на канале начался."
+msgstr "Request approval started on the channel."
+
+#: core/main/message_bank.py:624
+msgid "Чистка началась."
+msgstr "Cleaning started."
+
+#: core/main/message_bank.py:627
+msgid "Рассылка началась."
+msgstr "Mailing started."
+
+#: core/main/message_bank.py:630
+msgid "Запланированное время приема заявок обновлено."
+msgstr "Scheduled time for request approval has been updated."
+
+#: core/main/message_bank.py:633
+msgid "Запланированное время чистки обновлено."
+msgstr "Scheduled time for cleaning has been updated."
+
+#: core/main/message_bank.py:636
+msgid "Запланированное время рассылки обновлено."
+msgstr "Scheduled time for mailing has been updated."
+
+#: core/main/message_bank.py:639
+msgid "🔸 Эта функция доступна с подпиской Prime и выше."
+msgstr "🔸 This function is available for subscription Prime and above."
+
+#: core/main/message_bank.py:642
+msgid "🔸 Эта функция доступна с подпиской Prime Pro и выше."
+msgstr "🔸 This function is available for subscription Prime.Pro and above."
+
+#: core/main/message_bank.py:645
+msgid "🔸 Эта функция доступна только для владельца."
+msgstr "🔸 This function is available only for bot owner."
+
+#: core/main/message_bank.py:651
+msgid ""
+"Вы оплачиваете тариф: <b>{subscription_name} на {days_number} дней</b>\n"
+"Бот: <b>@{bot_name}</b>\n"
+"Email: <b>{email}</b>\n"
+"\n"
+"Итого к оплате: <b>₴ {price}</b>\n"
+"\n"
+"⚠ Внимание: оплачивая подписку, вы принимаете условия <a "
+"href=\"https://www.nova.in.ua/offer\">оферты</a>. Новое пополнение "
+"суммируется с текущим оплаченным периодом."
+msgstr ""
+"You are paying for tariff: <b>{subscription_name} for {days_number} "
+"days</b>\n"
+"Bot: <b>@{bot_name}</b>\n"
+"Email: <b>{email}</b>\n"
+"\n"
+"Total: <b>₴ {price}</b>\n"
+"\n"
+"Attention: by paying for subscription, you accept terms and conditions <a"
+" href=\"https://www.nova.in.ua/offer\">offer</a>. New payment will be "
+"added to your current paid period."
+
+#: core/main/message_bank.py:659
+msgid ""
+"Вы оплачиваете тариф: {subscription_name} на {days_number} дней\n"
+"Бот: {bot_name}\n"
+"Email: {email}\n"
+"\n"
+"Итого к оплате: ⭐️ {price}\n"
+"\n"
+"Новое пополнение суммируется с текущим оплаченным периодом."
+msgstr ""
+"You are paying for tariff: {subscription_name} for {days_number} days\n"
+"Bot: {bot_name}\n"
+"Email: {email}\n"
+"\n"
+"Total: ⭐️ {price}\n"
+"\n"
+"New payment will be added to your current paid period."
+
+#: core/main/message_bank.py:666
+msgid "Введите email для отправки чека."
+msgstr "Enter email for receipt."
+
+#: core/main/message_bank.py:669
+msgid ""
+"Ваш баланс: <b>₴ {balance}</b>\n"
+"\n"
+"Баланс может быть использован для полной оплаты подписки.\n"
+"\n"
+"Чтобы открыть реферальное меню, воспользуйтесь командой /ref"
+msgstr ""
+"Your balance: <b>₴ {balance}</b>\n"
+"\n"
+"Balance can be used to pay for subscription in full.\n"
+"\n"
+"To open referral menu, use the command /ref"
+
+#: core/main/message_bank.py:674
+msgid "Недостаточно бонусов для оплаты подписки."
+msgstr "Insufficient balance for subscription payment."
+
+#: core/main/message_bank.py:677
+msgid "Вы успешно приобрели подписку {subscription} на {days} дней!"
+msgstr ""
+"You successfully purchased the subscription {subscription} for {days} "
+"days!"
+
+#: core/main/message_bank.py:680
+msgid ""
+"<b>Вы успешно приобрели подписку {subscription} на {days} дней для:</b>\n"
+"@{bot_name} - {represent_date}\n"
+msgstr ""
+"<b>You've successfully purchased the subscription {subscription} for "
+"{days} days for:</b>\n"
+"@{bot_name} - {represent_date}\n"
+
+#: core/main/message_bank.py:684
+msgid ""
+"<b>Не удалось приобрести подписку {subscription} на {days} дней для:</b>\n"
+"@{bot_name}\n"
+msgstr ""
+"<b>Failed to purchase the subscription {subscription} for {days} days "
+"for:</b>\n"
+"@{bot_name}\n"
+
+#: core/main/message_bank.py:688
+msgid ""
+"🔸🔒 <b>Внимание!</b> Запланированная админ-рассылка будет запущена 🗓 "
+"<b>{time}</b>\n"
+"\n"
+"Вы не сможете запустить рассылку в это время на ботах, которые не имеют "
+"активной подписки:\n"
+"\n"
+"@{bots_text}\n"
+"\n"
+"Если вы не желаете запуска админ-рассылки на ваших ботах, активируйте "
+"подписку в Настройках.\n"
+"\n"
+"Узнайте больше о возможностях и функциях бота используя команду /prime\n"
+"\n"
+"<i>Хорошего дня!</i>"
+msgstr ""
+"🔸🔒 <b>Attention!</b> Scheduled admin mailing will be launched on 🗓 "
+"<b>{time}</b>\n"
+"\n"
+"At that time, you will not be able to start mailing on bots that don't "
+"have an active subscription:\n"
+"\n"
+"@{bots_text}\n"
+"\n"
+"If you don't want to have admin mailing launched on your bots, activate "
+"the subscription in Settings.\n"
+"\n"
+"Learn more about the features and functions of the bot using the command "
+"/prime\n"
+"\n"
+"<i>Have a good day!</i>"
+
+#: core/main/message_bank.py:700
+msgid ""
+"▪️ <b>Дополнительные ветки</b> ▪️\n"
+"\n"
+"В этом меню вы можете создать ветки для определенных пригласительных "
+"ссылок."
+msgstr ""
+"▪️ <b>Additional branches</b> ▪️\n"
+"\n"
+"In this menu you can create branches for specific invite links."
+
+#: core/main/message_bank.py:704
+msgid ""
+"Пришлите название новой ветки.\n"
+"\n"
+"Совет: выбирайте короткое название, которое отображает тип закупа по этой"
+" ветке."
+msgstr ""
+"Send the title for a new branch.\n"
+"\n"
+"Tip: choose a short name that that reflects the type of purchase for this"
+" branch."
+
+#: core/main/message_bank.py:708 core/main/message_bank.py:743
+msgid ""
+"Теперь отправьте пригласительную ссылку, по которой будут отправлены "
+"приветствия этой ветки.\n"
+"\n"
+"Чтобы указать несколько ссылок, отправьте их через пробел или с нового "
+"ряда:\n"
+"\n"
+"https://example1.com https://example2.com\n"
+"https://example3.com\n"
+"https://example4.com"
+msgstr ""
+"Please send an invite link which will be assigned to the greetings of "
+"this branch.\n"
+"\n"
+"To provide multiple links, send them separately or from a new row:\n"
+"\n"
+"https://example1.com https://example2.com\n"
+"https://example3.com\n"
+"https://example4.com"
+
+#: core/main/message_bank.py:719
+msgid ""
+"Ветка: <b>{branch_name}</b>\n"
+"Ссылки: {links}"
+msgstr ""
+"Branch: <b>{branch_name}</b>\n"
+"Links: {links}"
+
+#: core/main/message_bank.py:723
+msgid "Введите новое название ветки."
+msgstr "Enter a new name for the branch."
+
+#: core/main/message_bank.py:726
+msgid ""
+"Вы уверены, что хотите удалить ветку?\n"
+"\n"
+"Все приветствия, связанные с данной веткой, также будут удалены."
+msgstr ""
+"Are you sure you want to delete the branch?\n"
+"\n"
+"All greetings assigned to this branch will be removed as well."
+
+#: core/main/message_bank.py:730
+msgid "Ветка была удалена."
+msgstr "Branch has been deleted."
+
+#: core/main/message_bank.py:733
+msgid "Максимальное количество ссылок в ветке {number}."
+msgstr "Maximum number of links in branch — {number}."
+
+#: core/main/message_bank.py:736
+msgid ""
+"Отправьте новую пригласительную ссылку. Она будет добавлена к списку "
+"текущих ссылок.\n"
+"\n"
+"Чтобы указать несколько ссылок, отправьте их через пробел или с нового "
+"ряда:\n"
+"\n"
+"https://example1.com https://example2.com\n"
+"https://example3.com\n"
+"https://example4.com"
+msgstr ""
+"Send an invite link. It will be added to the list of current links.\n"
+"\n"
+"To provide multiple links, send them separately or from a new row:\n"
+"\n"
+"https://example1.com https://example2.com\n"
+"https://example3.com\n"
+"https://example4.com"
+
+#: core/main/message_bank.py:750
+msgid "Вы уверены, что хотите удалить все ссылки для этой ветки?"
+msgstr "Are you sure you want to delete all links for this branch?"
+
+#: core/main/message_bank.py:753
+msgid "Ссылки были удалены."
+msgstr "Links have been deleted."
+
+#: core/main/message_bank.py:756
+msgid "Выберите ветку для этого приветствия."
+msgstr "Choose the branch for greeting."
+
+#: core/main/message_bank.py:759
+msgid "У вас создана только основная ветка."
+msgstr "You have only main branch."
+
+#: core/main/message_bank.py:762
+msgid "Выберите ветку для просмотра приветствий."
+msgstr "Select a branch to view its greetings."
+
+#: core/main/message_bank.py:765
+msgid "Статистика прохождения капчи за <b>{period_pass}</b>"
+msgstr "Captcha completion statistics for <b>{period_pass}</b>"
+
+#: core/main/message_bank.py:768
+msgid ""
+"Всего заявок: <b>{total_tests}</b>\n"
+"Прошли капчу: <b>{total_passed} ({overall_pass_rate}%)</b>"
+msgstr ""
+"Total requests: <b>{total_tests}</b>\n"
+"Passed captcha: <b>{total_passed} ({overall_pass_rate}%)</b>"
+
+#: core/main/message_bank.py:772
+msgid "🔸 Всего: <b>{total}</b> | Прошли: <b>{passed}</b> (<b>{rate}</b>%)"
+msgstr "🔸 Total: <b>{total}</b> | Passed: <b>{passed}</b> (<b>{rate}</b>%)"
+
+#: core/main/message_bank.py:775
+msgid "История хранится 3 месяца."
+msgstr "History is stored for 3 months."
+
+#: core/main/message_bank.py:778
+msgid "Данные на следующий месяц отсутствуют."
+msgstr "There is no data for next month."
+
+#: core/main/tools.py:1473
+msgid "После подачи"
+msgstr "After sumbitting"
+
+#: core/main/tools.py:1474
+msgid "Повторная подача"
+msgstr "Re-submitting"
+
+#: core/main/tools.py:1475
+msgid "После вступления"
+msgstr "After joining"
+
+#: core/main/tools.py:1476
+msgid "Прощание"
+msgstr "Goodbye"
+
+#: core/main/tools.py:1477
+msgid "Автоответ"
+msgstr "Auto-reply"
+
+#: core/main/tools.py:1552
+msgid "Только рассылка"
+msgstr "Mailing only"
+
+#: core/main/tools.py:1580
+msgid "Выключен"
+msgstr "Off"
+
+#: core/main/tools.py:1583
+msgid "С задержкой"
+msgstr "With delay"
+
+#: core/main/templates/settings_schedule_import.html:10 core/main/tools.py:1597
+msgid "Пн"
+msgstr "Mon"
+
+#: core/main/tools.py:1597
+msgid "Вт"
+msgstr "Tue"
+
+#: core/main/templates/settings_schedule_import.html:11 core/main/tools.py:1597
+msgid "Ср"
+msgstr "Wed"
+
+#: core/main/templates/settings_schedule_import.html:12 core/main/tools.py:1597
+msgid "Чт"
+msgstr "Thu"
+
+#: core/main/tools.py:1597
+msgid "Пт"
+msgstr "Fri"
+
+#: core/main/tools.py:1597
+msgid "Сб"
+msgstr "Sat"
+
+#: core/main/tools.py:1597
+msgid "Вс"
+msgstr "Sun"
+
+#: core/main/tools.py:1601 core/main/tools.py:1605
+msgid "Понедельник"
+msgstr "Monday"
+
+#: core/main/tools.py:1601 core/main/tools.py:1605
+msgid "Вторник"
+msgstr "Tuesday"
+
+#: core/main/tools.py:1601
+msgid "Среда"
+msgstr "Wednesday"
+
+#: core/main/tools.py:1601 core/main/tools.py:1605
+msgid "Четверг"
+msgstr "Thursday"
+
+#: core/main/tools.py:1601
+msgid "Пятница"
+msgstr "Friday"
+
+#: core/main/tools.py:1601
+msgid "Суббота"
+msgstr "Saturday"
+
+#: core/main/tools.py:1601 core/main/tools.py:1605
+msgid "Воскресенье"
+msgstr "Sunday"
+
+#: core/main/tools.py:1605
+msgid "Среду"
+msgstr "Wednesday"
+
+#: core/main/tools.py:1605
+msgid "Пятницу"
+msgstr "Friday"
+
+#: core/main/tools.py:1605
+msgid "Субботу"
+msgstr "Saturday"
+
+#: core/main/tools.py:1735
+msgid "Массовый прием заявок"
+msgstr "Bulk request approval"
+
+#: core/main/tools.py:1736
+msgid "Массовое отклонение заявок"
+msgstr "Bulk request rejecting"
+
+#: core/main/tools.py:1737
+msgid "Обнуление показателий заявок"
+msgstr "Reset requests indicators"
+
+#: core/main/tools.py:1738
+msgid "Проверка вступивших"
+msgstr "Check joined"
+
+#: core/main/tools.py:1752
+msgid "Регулярный"
+msgstr "Regular"
+
+#: core/main/tools.py:1753
+msgid "Обычный"
+msgstr "Usual"
+
+#: core/main/utils.py:80
+msgid "Nova Постинг"
+msgstr "Nova Posting"
+
+#: core/main/templates/start.html:1 core/main/utils.py:81
+msgid "Nova Трафик"
+msgstr "Nova Traffic"
+
+#: core/main/utils.py:82
+msgid "Nova Магазин"
+msgstr "Nova Store"
+
+#: core/main/templates/add_new_bot.html:1
+msgid ""
+"Бот для трафика создается в 2 этапа:\n"
+"\n"
+"1. Создайте основу для бота в @BotFather → команда /newbot\n"
+"2. Пришлите сюда token бота или просто перешлите целиком сообщение c "
+"токеном из @BotFather\n"
+"\n"
+"⚠ Внимание: не подключайте ботов, которые используются в других сервисах "
+"(в том числе Nova-сервисах).\n"
+"\n"
+"Нужна помощь? Воспользуйтесь командой /help"
+msgstr ""
+"Traffic bot is created in 2 steps:\n"
+"\n"
+"1. Create a base for bot in @BotFather → command /newbot\n"
+"2. Send the bot token here or simply forward the entire message with "
+"token from @BotFather\n"
+"\n"
+"⚠ Note: do not connect bots that are used in other services (including "
+"Nova services).\n"
+"\n"
+"Need help? Use the /help command."
+
+#: core/main/templates/add_reply_buttons.html:1
+msgid ""
+"Выберите размер клавиатуры и отправьте сюда текст клавиатуры в следующем "
+"формате:"
+msgstr ""
+"Choose the keyboard size and send the keyboard text here in the following"
+" format:"
+
+#: core/main/templates/add_reply_buttons.html:3
+#: core/main/templates/add_reply_buttons.html:8
+#: core/main/templates/add_url_buttons.html:2
+#: core/main/templates/add_url_buttons.html:7
+msgid "Кнопка 1"
+msgstr "Button 1"
+
+#: core/main/templates/add_reply_buttons.html:4
+#: core/main/templates/add_reply_buttons.html:8
+#: core/main/templates/add_url_buttons.html:3
+#: core/main/templates/add_url_buttons.html:7
+msgid "Кнопка 2"
+msgstr "Button2"
+
+#: core/main/templates/add_reply_buttons.html:5
+#: core/main/templates/add_url_buttons.html:4
+msgid "https://i.ibb.co/sJBM6nG/ru-url-buttons.png"
+msgstr "https://i.ibb.co/sJBM6nG/ru-url-buttons.png"
+
+#: core/main/templates/add_reply_buttons.html:6
+#: core/main/templates/add_url_buttons.html:5
+msgid ""
+"Используйте разделитель \"|\", чтобы добавить до трех кнопок в один ряд "
+"(допустимо 15 рядов):"
+msgstr ""
+"Use the separator \"|\", to add up to three buttons in one row (up to 15 "
+"rows allowed):"
+
+#: core/main/templates/add_reply_buttons.html:9
+#: core/main/templates/add_url_buttons.html:8
+msgid "Кнопка 3"
+msgstr "Button 3"
+
+#: core/main/templates/add_reply_buttons.html:9
+#: core/main/templates/add_url_buttons.html:8
+msgid "Кнопка 4"
+msgstr "Button 4"
+
+#: core/main/templates/add_url_buttons.html:1
+msgid "Отправьте боту список URL-кнопок в следующем формате:"
+msgstr "Send the list of URL buttons in the following format:"
+
+#: core/main/templates/all_scheduled_bulk_requests.html:1
+#: core/main/templates/content_plan_bulk_request.html:1
+msgid "Все каналы"
+msgstr "All channels"
+
+#: core/main/templates/all_scheduled_bulk_requests.html:3
+#: core/main/templates/all_scheduled_cleanings.html:3
+#: core/main/templates/all_scheduled_mailings.html:3
+msgid "Запланировано"
+msgstr "Scheduled"
+
+#: core/main/templates/all_scheduled_bulk_requests.html:3
+#: core/main/templates/content_plan_bulk_request.html:3
+#: core/main/templates/schedule_bulk_request.html:1
+msgid "прием заявок"
+msgstr "requests approval"
+
+#: core/main/templates/all_scheduled_bulk_requests.html:3
+#: core/main/templates/content_plan_bulk_request.html:3
+#: core/main/templates/schedule_bulk_request.html:1
+msgid "приема заявок"
+msgstr "requests approvals"
+
+#: core/main/templates/all_scheduled_bulk_requests.html:3
+#: core/main/templates/content_plan_bulk_request.html:3
+#: core/main/templates/schedule_bulk_request.html:1
+msgid "приемов заявок"
+msgstr "requests approvals"
+
+#: core/main/templates/all_scheduled_bulk_requests.html:5
+msgid "Вы можете посмотреть информацию о приеме заявок нажав на время."
+msgstr ""
+"You can view information about the requests approval by clicking on the "
+"time."
+
+#: core/main/templates/all_scheduled_cleanings.html:3
+#: core/main/templates/content_plan_cleaning.html:3
+#: core/main/templates/create_cleaning_schedule.html:1
+msgid "чистка"
+msgstr "cleaning"
+
+#: core/main/templates/all_scheduled_cleanings.html:3
+#: core/main/templates/content_plan_cleaning.html:3
+#: core/main/templates/create_cleaning_schedule.html:1
+msgid "чистки"
+msgstr "cleanings"
+
+#: core/main/templates/all_scheduled_cleanings.html:3
+#: core/main/templates/content_plan_cleaning.html:3
+#: core/main/templates/create_cleaning_schedule.html:1
+msgid "чисток"
+msgstr "cleanings"
+
+#: core/main/templates/all_scheduled_cleanings.html:5
+msgid "Вы можете посмотреть информацию о чистке нажав на время."
+msgstr "You can view information about the cleaning by clicking on the time."
+
+#: core/main/templates/all_scheduled_mailings.html:3
+#: core/main/templates/content_plan_mailing.html:3
+#: core/main/templates/create_message_schedule.html:1
+msgid "рассылка"
+msgstr "mailing"
+
+#: core/main/templates/all_scheduled_mailings.html:3
+#: core/main/templates/content_plan_mailing.html:3
+#: core/main/templates/create_message_schedule.html:1
+msgid "рассылки"
+msgstr "mailings"
+
+#: core/main/templates/all_scheduled_mailings.html:3
+#: core/main/templates/content_plan_mailing.html:3
+#: core/main/templates/create_message_schedule.html:1
+msgid "рассылок"
+msgstr "mailings"
+
+#: core/main/templates/all_scheduled_mailings.html:5
+msgid "Вы можете посмотреть информацию о рассылке нажав на время."
+msgstr "You can view information about the mailing by clicking on the time."
+
+#: core/main/templates/available_greeting_types.html:1
+msgid ""
+"Доступные виды приветствий:\n"
+"\n"
+"▪️ после подачи заявки на вступ в канал;\n"
+"▪️ при повторной подачи заявки пользователем;\n"
+"▪️ после вступления в канал;\n"
+"▪️ после выхода из канала (прощание);\n"
+"▪️ автоответ (ответ на сообщение пользователя)."
+msgstr ""
+"Available types of greetings:\n"
+"\n"
+"▪️ after submitting a request to join the channel;\n"
+"▪️ re-submitting a request;\n"
+"▪️ after joining the channel;\n"
+"▪️ after leaving the channel (goodbye);\n"
+"▪️ auto-reply (response to a user's message)."
+
+#: core/main/templates/bulk_request_description.html:3
+#: core/main/templates/channel_manage.html:11
+msgid "Кол-во мест"
+msgstr "Seats limit"
+
+#: core/main/templates/bulk_request_description.html:3
+msgid "Кол-во вступивших"
+msgstr "Joined number"
+
+#: core/main/templates/captcha_above_this_message.html:1
+msgid "Капча находится над этим сообщением"
+msgstr "Captcha is above this message"
+
+#: core/main/templates/captcha_main_menu.html:1
+msgid "Меню капчи"
+msgstr "Captcha menu"
+
+#: core/main/templates/captcha_main_menu.html:3
+msgid "Инструкция: что такое капча и зачем она нужна?"
+msgstr "Guide: What is a captcha and why is it needed?"
+
+#: core/main/templates/captcha_main_menu.html:5
+msgid ""
+"В разделе Статистика вы можете посмотреть сколько запросов на капчу было "
+"отправлено за день/неделю/месяц и сколько пользователей ее прошли."
+msgstr ""
+"In the Statistics section, you can see how many captcha requests were "
+"sent per day/week/month and how many users passed it."
+
+#: core/main/templates/captcha_statistics.html:1
+msgid "Дата создания капчи"
+msgstr "Captcha creation date"
+
+#: core/main/templates/captcha_statistics.html:2
+msgid "Нажатий кнопок"
+msgstr "Buttons clicks"
+
+#: core/main/templates/captcha_statistics.html:4
+#: core/main/templates/creative_main_menu.html:3
+#: core/main/templates/greeting_main_menu.html:3
+#: core/main/templates/greeting_main_menu.html:5
+#: core/main/templates/greeting_main_menu.html:6
+#: core/main/templates/greeting_main_menu.html:7
+#: core/main/templates/greeting_main_menu.html:8
+#: core/main/templates/greeting_main_menu.html:9
+#: core/main/templates/main_menu.html:9 core/main/templates/main_menu.html:10
+msgid "шт"
+msgstr "pcs"
+
+#: core/main/templates/captcha_statistics.html:6
+msgid ""
+"Совет: данные для статистики берутся с момента создания новой капчи. "
+"Чтобы иметь более точные данные, старайтесь не редактировать капчу "
+"слишком часто."
+msgstr ""
+"Tip: statistics data is collected from the moment a new captcha is "
+"created. To have more accurate data, try not to edit the captcha too "
+"often."
+
+#: core/main/templates/captcha_when_to_send_menu.html:1
+msgid "Тип капчи"
+msgstr "Captcha type"
+
+#: core/main/templates/captcha_when_to_send_menu.html:1
+msgid "перед приветствием"
+msgstr "before greeting"
+
+#: core/main/templates/captcha_when_to_send_menu.html:1
+msgid "после"
+msgstr "after"
+
+#: core/main/templates/captcha_when_to_send_menu.html:1
+msgid "приветствия"
+msgstr "greeting"
+
+#: core/main/templates/captcha_when_to_send_menu.html:2
+#: core/main/templates/channel_manage.html:3
+#: core/main/templates/main_menu.html:4
+msgid "Статус"
+msgstr "Status"
+
+#: core/main/templates/captcha_when_to_send_menu.html:2
+msgid "обязательна для прохождения"
+msgstr "required to pass"
+
+#: core/main/templates/captcha_when_to_send_menu.html:2
+msgid "необязательна для прохождения"
+msgstr "not required to pass"
+
+#: core/main/templates/captcha_when_to_send_menu.html:4
+msgid ""
+"Способы отправки капчи:\n"
+"\n"
+"▪️ отключить отправку;\n"
+"▪️ перед приветствием;\n"
+"▪️ после приветственного сообщения (выбрать номер приветствия).\n"
+"\n"
+"Статус капчи:\n"
+"\n"
+"▫️ по желанию — приветствия отправляются, даже если пользователь не "
+"прошел капчу. Если эта функция выключена, приветствия будут отправлены "
+"только после прохождения капчи.\n"
+"\n"
+"⚠ Внимание: если капча выключена, бот не сможет записать пользователя в "
+"свою базу."
+msgstr ""
+"Methods of sending captcha:\n"
+"\n"
+"▪️ disable sending;\n"
+"▪️ before greeting;\n"
+"▪️ after greeting (choose number).\n"
+"\n"
+"Captcha status:\n"
+"\n"
+"▫️ optional - greetings are sent even if the user does not pass the "
+"captcha. If this feature is disabled, greetings will only be sent after "
+"passing the captcha.\n"
+"\n"
+"⚠ Attention: if captcha is disabled, bot will not be able to add the user"
+" to its database."
+
+#: core/main/templates/channel_manage.html:4
+msgid ""
+"У бота нет доступа к этому каналу/группе и он не может принимать заявки. "
+"Проверьте, что бот добавлен правильно и имеет необходимые права."
+msgstr ""
+"Bot does not have access to this channel/group, and it cannot approve "
+"pending requests. Check that the bot is added correctly and has the "
+"necessary permissions."
+
+#: core/main/templates/channel_manage.html:5
+msgid "Подписчиков"
+msgstr "Subscribers"
+
+#: core/main/templates/channel_manage.html:7
+msgid "Последний прием"
+msgstr "Last approval"
+
+#: core/main/templates/channel_manage.html:8
+msgid "Следующий прием"
+msgstr "Next approval"
+
+#: core/main/templates/channel_manage.html:10
+msgid "Кол-во заявок"
+msgstr "Pending requests"
+
+#: core/main/templates/channel_regular_accept.html:1
+msgid ""
+"Если вы хотите принимать заявки в определенные дни, настройте регулярный "
+"прием в этом разделе. Для этого выберите день недели, нажмите \"➕ "
+"Добавить время\" и введите время начала приема заявок."
+msgstr ""
+"If you want to accept requests on specific days, set up regular requests "
+"approval in this section. Choose the day of the week, press \"➕ Add "
+"time\" and enter the start time for accepting requests."
+
+#: core/main/templates/channel_regular_accept.html:3
+msgid "Текущие настройки регулярного приема"
+msgstr "Current regular approval settings"
+
+#: core/main/templates/channel_regular_accept.html:5
+#: core/main/templates/channel_time_table.html:3
+msgid "Выбранный день"
+msgstr "Selected day"
+
+#: core/main/templates/channel_regular_accept.html:5
+msgid "Добавьте конкретное время для приема"
+msgstr "Add specific time for requests approval"
+
+#: core/main/templates/channel_time_table.html:1
+msgid "В этом разделе вы можете настроить расписание приема заявок для канала"
+msgstr ""
+"In this section, you can set up a schedule for requests approval for the "
+"channel"
+
+#: core/main/templates/channel_time_table.html:1
+msgid "чтобы планировать все приемы и управлять каналом в один клик."
+msgstr "to plan all approvals and manage the channel in one click."
+
+#: core/main/templates/channel_time_table.html:3
+msgid "Добавьте конкретное время для приема."
+msgstr "Add specific time for requests approval."
+
+#: core/main/templates/channels_main_menu.html:1
+msgid "Каналы и группы"
+msgstr "Channels and groups"
+
+#: core/main/templates/channels_main_menu.html:3
+msgid "Список каналов и групп где бот"
+msgstr "List of channels and groups where bot"
+
+#: core/main/templates/channels_main_menu.html:3
+msgid "добавлен администратором."
+msgstr "is administrator."
+
+#: core/main/templates/channels_main_menu.html:3
+msgid ""
+"Нажав на канал вы сможете настроить прием заявок. \n"
+"\n"
+"⌘ Инструкция: как добавить бота в канал?"
+msgstr ""
+"By clicking on the channel, you will be able to configure the requests "
+"approval. \n"
+"\n"
+"⌘ Guide: how to add a bot to the channel?"
+
+#: core/main/templates/choice_subscription_type.html:1
+msgid ""
+"У вас отсутствует активная подписка на этом боте.\n"
+"\n"
+"На бесплатном тарифе проводится админ-рассылка."
+msgstr ""
+"There is no active subscription for this bot.\n"
+"\n"
+"The global mailing is launched on free tariff."
+
+#: core/main/templates/choice_subscription_type.html:4
+#: core/main/templates/main_menu.html:7
+msgid "Действует до"
+msgstr "Valid until"
+
+#: core/main/templates/choice_subscription_type.html:6
+msgid "Подробнее о каждом тарифе вы можете узнать на нашем сайте"
+msgstr "Learn more about the tariffs on our website"
+
+#: core/main/templates/cleaning_main_menu.html:1
+msgid "Меню чистки"
+msgstr "Cleaning menu"
+
+#: core/main/templates/cleaning_main_menu.html:3
+#: core/main/templates/mailing_main_menu.html:3
+msgid "Сегодняшняя история"
+msgstr "Today's history"
+
+#: core/main/templates/content_plan_bulk_request.html:3
+#: core/main/templates/content_plan_cleaning.html:3
+#: core/main/templates/content_plan_mailing.html:3
+#: core/main/templates/create_cleaning_schedule.html:1
+#: core/main/templates/create_message_schedule.html:1
+#: core/main/templates/schedule_bulk_request.html:1
+msgid "На"
+msgstr "On"
+
+#: core/main/templates/content_plan_bulk_request.html:3
+#: core/main/templates/schedule_bulk_request.html:1
+msgid ""
+"отсутствуют запланированные приемы заявок. Чтобы посмотреть другие даты "
+"воспользуйтесь кнопками ниже."
+msgstr ""
+"no scheduled requests approvals found. To check other dates use the "
+"buttons below."
+
+#: core/main/templates/content_plan_bulk_request.html:3
+#: core/main/templates/content_plan_cleaning.html:3
+#: core/main/templates/content_plan_mailing.html:3
+#: core/main/templates/create_cleaning_schedule.html:1
+#: core/main/templates/create_message_schedule.html:1
+#: core/main/templates/schedule_bulk_request.html:1
+msgid "запланировано"
+msgstr "scheduled"
+
+#: core/main/templates/content_plan_bulk_request.html:5
+msgid ""
+"Вы можете посмотреть информацию о приеме заявок нажав на время.\n"
+"\n"
+"☑️ - cобытие состоялось\n"
+"🔘 - событие запланировано"
+msgstr ""
+"You can view information about request approval by clicking on the time.\n"
+"\n"
+"☑️ - event happened\n"
+"🔘 - event scheduled"
+
+#: core/main/templates/content_plan_cleaning.html:3
+#: core/main/templates/create_cleaning_schedule.html:1
+msgid ""
+"отсутствуют запланированные чистки. Чтобы посмотреть другие даты "
+"воспользуйтесь кнопками ниже."
+msgstr "no scheduled cleanings found. To check other dates use the buttons below."
+
+#: core/main/templates/content_plan_cleaning.html:5
+msgid ""
+"Вы можете посмотреть информацию о чистке нажав на время.\n"
+"\n"
+"☑️ - cобытие состоялось\n"
+"🔘 - событие запланировано"
+msgstr ""
+"You can view information about cleaning by clicking on the time.\n"
+"\n"
+"☑️ - event happened\n"
+"🔘 - event scheduled"
+
+#: core/main/templates/content_plan_mailing.html:3
+#: core/main/templates/create_message_schedule.html:1
+msgid ""
+"отсутствуют запланированные рассылки. Чтобы посмотреть другие даты "
+"воспользуйтесь кнопками ниже."
+msgstr "no scheduled mailings found. To check other dates use the buttons below."
+
+#: core/main/templates/content_plan_mailing.html:5
+msgid ""
+"Вы можете посмотреть информацию о рассылке нажав на время.\n"
+"\n"
+"☑️ - cобытие состоялось\n"
+"🔘 - событие запланировано"
+msgstr ""
+"You can view information about mailing by clicking on the time.\n"
+"\n"
+"☑️ - event happened\n"
+"🔘 - event scheduled"
+
+#: core/main/templates/create_cleaning_schedule.html:1
+#: core/main/templates/create_message_schedule.html:1
+msgid "в боте"
+msgstr "in bot"
+
+#: core/main/templates/create_cleaning_schedule.html:5
+msgid ""
+"Введите новое время для чистки. Сменить дату размещения можно с помощью "
+"кнопок навигации или отправив ее вместе со временем.\n"
+"\n"
+"⌘ Формат:\n"
+"18 01\n"
+"18:01 16 8\n"
+"18 01 16.8.2020\n"
+"18 01 16 8 2020"
+msgstr ""
+"Enter a new time for cleaning. You can change the placement date using "
+"the navigation buttons or by sending it together with the time.\n"
+"\n"
+"⌘ Format:\n"
+"18 01\n"
+"18:01 16 8\n"
+"18 01 16.8.2020\n"
+"18 01 16 8 2020"
+
+#: core/main/templates/create_message_schedule.html:5
+msgid ""
+"Введите новое время для рассылки. Сменить дату размещения можно с помощью"
+" кнопок навигации или отправив ее вместе со временем.\n"
+"\n"
+"⌘ Формат:\n"
+"18 01\n"
+"18:01 16 8\n"
+"18 01 16.8.2020\n"
+"18 01 16 8 2020"
+msgstr ""
+"Enter a new time for mailing. You can change the placement date using the"
+" navigation buttons or by sending it together with the time.\n"
+"\n"
+"⌘ Format:\n"
+"18 01\n"
+"18:01 16 8\n"
+"18 01 16.8.2020\n"
+"18 01 16 8 2020"
+
+#: core/main/templates/creative_main_menu.html:1
+msgid "Меню креативов"
+msgstr "Creatives menu"
+
+#: core/main/templates/creative_main_menu.html:3
+#: core/main/templates/main_menu.html:10
+msgid "Креативов"
+msgstr "Creatives"
+
+#: core/main/templates/creative_main_menu.html:5
+msgid ""
+"В этом разделе вы можете создавать, хранить и  редактировать ваши "
+"рекламные креативы, посты для рассылок, запасные приветствия и другие "
+"креативы. После этого их будет удобно пересылать другим админам уже в "
+"готовом виде или использовать внутри сервиса Nova Трафик.\n"
+"\n"
+"Выберите креатив для просмотра или создайте новый."
+msgstr ""
+"In this section, you can create, store, and edit your advertising "
+"creatives, posts for mailings, backup greetings, and other creatives. "
+"After that, it will be convenient to forward them to other admins in "
+"ready-made form or use them within Nova Traffic service.\n"
+"\n"
+"Choose a creative to view or create a new one."
+
+#: core/main/templates/greeting_main_menu.html:1
+msgid "Меню приветствий"
+msgstr "Greetings menu"
+
+#: core/main/templates/greeting_main_menu.html:3
+#: core/main/templates/main_menu.html:9
+msgid "Приветствий"
+msgstr "Greetings"
+
+#: core/main/templates/greeting_main_menu.html:5
+msgid "После подачи заявки"
+msgstr "After submitting request"
+
+#: core/main/templates/greeting_main_menu.html:6
+msgid "Повторная подача заявки"
+msgstr "Re-submitting request"
+
+#: core/main/templates/greeting_main_menu.html:7
+msgid "После вступления в канал"
+msgstr "After joining thee channel"
+
+#: core/main/templates/greeting_main_menu.html:8
+msgid "Прощание (выход из канала)"
+msgstr "Goodbye (leaving the channel)"
+
+#: core/main/templates/greeting_main_menu.html:9
+msgid "Автоответ (ответ на сообщение)"
+msgstr "Auto-reply (response to message)"
+
+#: core/main/templates/greeting_main_menu.html:11
+msgid ""
+"В этом разделе вы можете настроить приветственные сообщения которые "
+"получит пользователь после взаимодействия с вашим каналом или группой."
+msgstr ""
+"In this section, you can configure greeting messages that users will "
+"receive after interacting with your channel or group."
+
+#: core/main/templates/help.html:1
+msgid " Поддержка Nova "
+msgstr " Support Nova "
+
+#: core/main/templates/help.html:3
+msgid ""
+"Если у вас возникли вопросы, вы всегда можете обратиться в поддержку "
+"@nova_bot_support"
+msgstr ""
+"If you have any questions, you can always contact support "
+"@nova_bot_support"
+
+#: core/main/templates/help.html:5
+msgid "Также советуем подписаться на наши"
+msgstr "We also recommend subscribing to our"
+
+#: core/main/templates/help.html:5
+msgid "новости"
+msgstr "news"
+
+#: core/main/templates/help.html:5
+msgid ""
+"чтобы быть в курсе последних событий:\n"
+"▫️ плановые обновления сервиса;\n"
+"▫️ новый функционал;\n"
+"▫️ розыгрыши и акции."
+msgstr ""
+"to stay informed about the latest events:\n"
+"▫️ scheduled service updates;\n"
+"▫️ new functionality;\n"
+"▫️ giveaways and promotions."
+
+#: core/main/templates/help.html:10
+msgid "Полезные команды"
+msgstr "Useful links"
+
+#: core/main/templates/help.html:11
+msgid ""
+"/add - добавить бота\n"
+"/help - меню поддержки\n"
+"/prime - прайм-подписка бота\n"
+"/settings - управление настройками бота\n"
+"\n"
+"Введите / в поле сообщения чтобы получить доступ к другим полезным "
+"командам."
+msgstr ""
+"/add - add bot\n"
+"/help - support menu\n"
+"/prime - bot prime subscription\n"
+"/settings - manage bot settings\n"
+"\n"
+"Enter / in the message field to access other useful commands."
+
+#: core/main/templates/mailing_main_menu.html:1
+msgid "Меню рассылки"
+msgstr "Mailing menu"
+
+#: core/main/templates/main_menu.html:2
+msgid "Владелец"
+msgstr "Owner"
+
+#: core/main/templates/main_menu.html:5
+msgid "Бот недоступен. Узнайте как решить эту проблему здесь"
+msgstr "Bot is unavailable. Learn how to solve this problem here"
+
+#: core/main/templates/main_menu.html:15
+msgid "Текущий процесс"
+msgstr "Current process"
+
+#: core/main/templates/main_menu.html:17
+msgid "Процесс"
+msgstr "Process"
+
+#: core/main/templates/main_menu.html:18
+msgid "Состояние"
+msgstr "State"
+
+#: core/main/templates/main_menu.html:22
+msgid "Все"
+msgstr "All"
+
+#: core/main/templates/main_menu.html:23
+msgid "Активные"
+msgstr "Active"
+
+#: core/main/templates/main_menu.html:24
+msgid "Мертвые"
+msgstr "Dead"
+
+#: core/main/templates/main_menu.html:26
+msgid "Сегодня"
+msgstr "Today"
+
+#: core/main/templates/main_menu.html:27
+msgid "Вчера"
+msgstr "Yesterday"
+
+#: core/main/templates/main_menu.html:33
+msgid "Другие"
+msgstr "Other"
+
+#: core/main/templates/partners.html:1
+msgid " Реферальная программа "
+msgstr " Referral program "
+
+#: core/main/templates/partners.html:3
+msgid "Ваш баланс"
+msgstr "Your balance"
+
+#: core/main/templates/partners.html:3 core/main/templates/partners.html:5
+msgid "₴"
+msgstr "₴"
+
+#: core/main/templates/partners.html:4
+msgid "Кол-во приглашений"
+msgstr "Number of invites"
+
+#: core/main/templates/partners.html:4
+msgid "чел"
+msgstr "ppl"
+
+#: core/main/templates/partners.html:5
+msgid "Всего заработано"
+msgstr "Total earned"
+
+#: core/main/templates/partners.html:7
+msgid "Ваша реферальная ссылка"
+msgstr "Your referral link"
+
+#: core/main/templates/partners.html:10
+msgid "Приглашайте в наш сервис своих друзей и знакомых, и получайте"
+msgstr "Invite your friends and acquaintances to our service and get"
+
+#: core/main/templates/partners.html:10
+msgid ""
+"с их первой оплаты. Просто поделитесь персональной ссылкой или "
+"воспользуйтесь готовым креативом."
+msgstr ""
+"from their first payment. Just share a personal link or use a ready-made "
+"creative."
+
+#: core/main/templates/partners.html:12
+msgid "Полученные бонусы вы сможете использовать при оплате сервисов Nova."
+msgstr "Received bonuses can be used when paying for any service within Nova."
+
+#: core/main/templates/schedule_bulk_request.html:1
+msgid "в канале"
+msgstr "in channel"
+
+#: core/main/templates/schedule_bulk_request.html:5
+msgid ""
+"Введите новое время для приема заявок. Сменить дату размещения можно с "
+"помощью кнопок навигации или отправив ее вместе со временем.\n"
+"\n"
+"⌘ Формат:\n"
+"18 01\n"
+"18:01 16 8\n"
+"18 01 16.8.2020\n"
+"18 01 16 8 2020"
+msgstr ""
+"Enter a new time for request approval. You can change the placement date "
+"using the navigation buttons or by sending it together with the time.\n"
+"\n"
+"⌘ Format:\n"
+"18 01\n"
+"18:01 16 8\n"
+"18 01 16.8.2020\n"
+"18 01 16 8 2020"
+
+#: core/main/templates/settings_analysis.html:1
+msgid "Последний анализ"
+msgstr "Last analysis"
+
+#: core/main/templates/settings_analysis.html:3
+msgid ""
+"После каждой отправленной рассылки в статистике автоматически обновляется"
+" количество людей, заблокировавших вашего бота. У вас есть возможность "
+"проверить пользователей без запуска рассылки.\n"
+"\n"
+"⚠ Внимание: во время анализа нельзя запускать рассылки и повторять "
+"процедуру. Сразу после окончания проверки вы получите мини-отчет и ваша "
+"статистика обновится.\n"
+"\n"
+"Вы также можете почистить  пользователей со статистики, которые "
+"заблокировали вашего бота (мертвые), оставив только активную базу бота. "
+"Эта функция поможет сократить время рассылки."
+msgstr ""
+"After each sent mailing, the statistics is automatically updated with the"
+" number of users who have blocked your bot. You have the option to check "
+"users without launching mailing.\n"
+"\n"
+"⚠ Attention: During analysis, you cannot start mailing or repeat the "
+"procedure. Once the check is completed, you will receive a mini-report, "
+"and your statistics will be updated.\n"
+"\n"
+"You can also clean up users from the statistics who have blocked your bot"
+" (dead users), leaving only the active bot database. This function will "
+"help reduce mailing time."
+
+#: core/main/templates/settings_choice_timezone.html:1
+msgid "Найдено несколько временных зон с текущим временем"
+msgstr "Multiple time zones with the current time were found."
+
+#: core/main/templates/settings_choice_timezone.html:3
+msgid ""
+"Выберите зону вашего региона и бот автоматически будем подстраивать время"
+" публикаций в боте"
+msgstr ""
+"Select your region's time zone, and the bot will automatically adjust the"
+" publication times in the bot"
+
+#: core/main/templates/settings_keyboard.html:1
+msgid "Меню клавиатуры"
+msgstr "Keyboard menu"
+
+#: core/main/templates/settings_keyboard.html:3
+msgid ""
+"Вы можете настроить клавиатуру меню и выбрать функции к которым вы хотите"
+" иметь быстрый доступ.\n"
+"\n"
+"🔸 — добавлено на клавиатуру"
+msgstr ""
+"You can customize the menu keyboard and choose the functions you want to "
+"have quick access to.\n"
+"\n"
+"🔸 — added to the keyboard"
+
+#: core/main/templates/settings_notification.html:1
+msgid "Настройка уведомлений"
+msgstr "Notification settings"
+
+#: core/main/templates/settings_notification.html:3
+msgid ""
+"Вы можете выбрать какие уведомления вы хотите видеть в главном меню "
+"трафик бота.\n"
+"\n"
+"Напоминание о продлении подписки сервиса Nova Трафик приходит за 5, 3 и 1"
+" день до конца действия текущей подписки.\n"
+"\n"
+"🔈 — получать напоминание от бота\n"
+"🔸 — уведомление включено"
+msgstr ""
+"You can choose which notifications you want to see in the main menu of "
+"your traffic bot.\n"
+"\n"
+"A reminder to renew the subscription to Nova Traffic service is sent 5, "
+"3, and 1 day before the expiration of the current subscription.\n"
+"\n"
+"🔈 — receive reminders from the bot\n"
+"🔸 — notification enabled"
+
+#: core/main/templates/settings_schedule_import.html:1
+msgid "Пришлите расписание в следующем формате"
+msgstr "Send schedule in the following format"
+
+#: core/main/templates/settings_schedule_import.html:2
+msgid "День1: Время1, Время2"
+msgstr "Day1: Time1, Time2"
+
+#: core/main/templates/settings_schedule_import.html:3
+msgid "День2: Время3, Время4"
+msgstr "Day2: Time3, Time4"
+
+#: core/main/templates/settings_schedule_import.html:5
+msgid ""
+" — рассылка\n"
+"! — чистка\n"
+"# — прием заявок"
+msgstr ""
+" — mailing\n"
+"! — cleaning\n"
+"# — request approval"
+
+#: core/main/templates/settings_schedule_import.html:9
+msgid "Пример"
+msgstr "Example"
+
+#: core/main/templates/settings_timezone.html:1
+msgid "Часовой пояс в боте"
+msgstr "Timezone in bot"
+
+#: core/main/templates/settings_timezone.html:3
+msgid ""
+"Для его изменение выберите текущее время для вашего региона. Время для "
+"каждой временной зоны обновляется один раз в сутки."
+msgstr ""
+"To change it, select the current time for your region. The time for each "
+"timezone is updated once a day."
+
+#: core/main/templates/start.html:1
+msgid ""
+"сервис системы Nova для монетизации трафика: создание приветственных "
+"сообщений, прощаний, настройка капчи, рассылка и система облика "
+"прибыльности заливов.\n"
+"\n"
+"⌘ Узнайте больше о возможностях сервиса и как им пользоваться здесь"
+msgstr ""
+"service of Nova system for traffic monetization: creating greeting "
+"messages, goodbyes, setting up captcha, mailing and account of the "
+"purchases profitability.\n"
+"\n"
+"⌘ Learn more about the benefits of the service and how to use it here"
+
+#: core/main/templates/start.html:5
+msgid ""
+"Воспользуйтесь меню или командами для начала работы. Приятного "
+"пользования!"
+msgstr "Use the menu or commands to get started. Enjoy your experience!"
+
+#: core/main/templates/win.html:1
+msgid "Поздравляем, вы участвуете в розыгрыше \"Курс от Tumobog\""
+msgstr ""
+"Congratulations, you are participating in the giveaway \"Course from "
+"Tumobog\""
+
+#: core/main/templates/win.html:3
+msgid "Ваш счастливый билет"
+msgstr "Your lucky ticket"
+
+#: core/main/templates/win.html:5
+msgid "Призы"
+msgstr "Prizes"
+
+#: core/main/templates/win.html:6
+msgid ""
+"1. Доступ к курсу от Tumobog\n"
+"2. Максимальная подписка на Nova Трафик на 30 дней (5 мест)\n"
+"3. Подписка на Nova Постинг на 90 дней (5 мест)"
+msgstr ""
+"1. Access to the course from Tumobog\n"
+"2. Maximum subscription to Nova Traffic for 30 days (5 users)\n"
+"3. Subscription to Nova Posting for 90 days (5 users)"
+
+#: core/main/templates/win.html:10
+msgid "Условия"
+msgstr "Conditions"
+
+#: core/main/templates/win.html:11
+msgid ""
+"Опубликовать 5 постов в собственном канале (от 1000 пдп) ИЛИ запустить 2 "
+"рассылки (на боте с 500+ аудиторией)"
+msgstr ""
+"Publish 5 posts in your channel (with 1000+ users) OR launch 2 mailings "
+"(on a bot with 500+ audience)"
+
+#: core/main/templates/win.html:12
+msgid "Быть подписанным на"
+msgstr "Follow our"
+
+#: core/main/templates/win.html:12
+msgid "Новости"
+msgstr "News"
+
+#: core/main/templates/win.html:14
+msgid ""
+"Все 🥳 Результаты розыгрыша: 24 апреля 20:00 в прямом эфире.\n"
+"\n"
+"Удачи!"
+msgstr ""
+"That's all 🥳 Results of giveaway: April 24, 20:00 on live broadcast.\n"
+"\n"
+"Good luck!"
+

@@ -1,0 +1,11 @@
+kind: Service
+apiVersion: v1
+metadata:
+  name: mongobetween-service
+spec:
+  selector:
+    app: mongobetween
+  ports:
+    - protocol: TCP
+      port: 27017
+      targetPort: 27017

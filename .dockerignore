@@ -1,0 +1,14 @@
+README.mdprod
+docker-compose.yml
+Dockerfile
+.env
+venv
+prod.env
+migrate.env
+dumps/
+*.zip
+.git/
+__pycache__/
+*.pyc
+.claude/
+memory/

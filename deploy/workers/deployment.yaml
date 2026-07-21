@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: trafficbot-huey
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: trafficbot-huey
+  template:
+    metadata:
+      labels:
+        app: trafficbot-huey
+    spec:
+      containers:
+      - name: app
+        image: europe-central2-docker.pkg.dev/PROJECT_ID/postingbot/trafficbot:latest
+        command: ["/bin/sh"]
+        args: ["-c", "huey_consumer.py huey_app.huey_greenlet_app -k thread -w 100 --max-delay 3 --no-periodic"]
+        envFrom:
+          - configMapRef:
+              name: trafficbot-configmap
+        imagePullPolicy: IfNotPresent
+        resources:
+          requests:
+#            cpu: '0.1'
+            memory: '300Mi'
+          limits:
+#            cpu: '0.1'
+            memory: '400Mi'
+      nodeSelector:
+        cloud.google.com/gke-nodepool: trafficbot-final

@@ -1,0 +1,51 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pgbouncer
+  namespace: trafficbot
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: pgbouncer
+  template:
+    metadata:
+      labels:
+        app: pgbouncer
+    spec:
+      containers:
+      - name: pgbouncer
+        image: edoburu/pgbouncer:latest
+        ports:
+        - containerPort: 5432
+        env:
+        - name: DATABASE_URL
+          valueFrom:
+            configMapKeyRef:
+              name: trafficbot-configmap
+              key: PG_BOUNCER_DB_URL
+        - name: AUTH_TYPE
+          value: "scram-sha-256"
+        - name: SERVER_RESET_QUERY
+          value: "DISCARD ALL"
+        - name: MAX_CLIENT_CONN
+          value: "10000"
+        # Server-side pool sizing (see DEPLOY.md / connection-drop incident).
+        # Default pool size of 20 in session mode was the bottleneck: under
+        # concurrency spikes child-bot requests waited for a free server slot
+        # and pgbouncer logged "client disconnect while server was not ready".
+        - name: POOL_MODE
+          value: "session"
+        - name: DEFAULT_POOL_SIZE
+          value: "50"
+        - name: MIN_POOL_SIZE
+          value: "10"
+        - name: RESERVE_POOL_SIZE
+          value: "10"
+        - name: RESERVE_POOL_TIMEOUT
+          value: "3"
+        - name: SERVER_IDLE_TIMEOUT
+          value: "120"
+        resources: {}
+      nodeSelector:
+        cloud.google.com/gke-nodepool: trafficbot-final

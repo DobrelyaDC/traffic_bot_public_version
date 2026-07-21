@@ -1,0 +1,33 @@
+👾 @{{ bot_name }}{% if not owner %}
+{{ gettext('Владелец') }}: <a href="tg://user?id={{ owner_id }}">{{ owner_name }}</a>{% endif %}
+
+{{ gettext('Статус') }}: {% if active %}🟢{% else %}🔴
+⌘ {{ gettext('Бот недоступен. Узнайте как решить эту проблему здесь') }}: {{ bot_unavailable_link }}{% endif %}
+{{ gettext('Подписка') }}: <b>{{ subscription_name }}</b>{% if subscription %}
+{{ gettext('Действует до') }}: <b>{{ valid_until_subscription }}</b>{% endif %}{% if info_greetings or info_creatives %}
+{% endif %}{% if info_greetings %}
+{{ gettext('Приветствий') }}: <b>{{ count_greetings }} {{ gettext('шт') }}</b>.{% endif %}{% if info_creatives %}
+{{ gettext('Креативов') }}: <b>{{ count_creatives }} {{ gettext('шт') }}</b>.{% endif %}{% if info_last_mailing or info_last_cleaning %}
+{% endif %}{% if info_last_mailing %}
+{{ gettext('Последняя рассылка') }}: <b>{{ last_mailing_date }}</b>{% endif %}{% if info_last_cleaning %}
+{{ gettext('Последняя чистка') }}: <b>{{ last_cleaning_date }}</b>{% endif %}
+{% if current_running_action and represent_task_state %}
+▪️ <b>{{ gettext('Текущий процесс') }}</b> ▪️
+
+<code>⎤ {{ gettext('Процесс') }}: {{ current_running_action }}
+⎦ {{ gettext('Состояние') }}: {{ represent_task_state }}</code>
+{% endif %}
+▪️ <b>{{ gettext('Статистика') }}</b> ▪️
+
+<code>⎤ {{ gettext('Все') }}: {{ all_users }}
+⎥ {{ gettext('Активные') }}: {{ active_users }} ({{ percent_active_users }}%)
+⎥ {{ gettext('Мертвые') }}: {{ inactive_users }} ({{ percent_inactive_users }}%)
+⎥
+⎥ {{ gettext('Сегодня') }}: + {{ today_users }}
+⎥ {{ gettext('Вчера') }}: + {{ yesterday_users }}
+{% if geo_lang %}⎥{% else %}⎦{% endif %} {{ gettext('Неделя') }}: + {{ week_users }}{% if not geo_lang %}</code>{% else %}
+⎥
+⎥ UA: {{ ua_users }} ({{ percent_ua_users }}%)
+⎥ RU: {{ ru_users }} ({{ percent_ru_users }}%)
+⎥ EN: {{ en_users }} ({{ percent_en_users }}%)
+⎦ {{ gettext('Другие') }}: {{ other_users }} ({{ percent_other_users }}%)</code>{% endif %}

@@ -1,0 +1,5 @@
+🕹️ {% if all_channels %}<b>{{ gettext('Все каналы') }}</b>{% else %}<b>{{ channel_name }}</b>{% endif %}
+
+{{ gettext('Запланировано') }} <b>{{ count_bulk_requests }} {% if count_bulk_requests == 1 %}{{ gettext('прием заявок') }}{% elif count_bulk_requests <= 4 %}{{ gettext('приема заявок') }}{% else %}{{ gettext('приемов заявок') }}{% endif %}</b>.
+
+{{ gettext('Вы можете посмотреть информацию о приеме заявок нажав на время.') }}

@@ -1,0 +1,6 @@
+{{ gettext('Дата создания капчи') }}: <b>{{ created_at }}</b>
+{{ gettext('Нажатий кнопок') }}:
+{% for keyboard_name, count_clicks in buttons_stats.items() %}
+{{ keyboard_name }} — <b>{{ count_clicks }} {{ gettext('шт') }}</b>.
+{% endfor %}
+⚠ {{ gettext('Совет: данные для статистики берутся с момента создания новой капчи. Чтобы иметь более точные данные, старайтесь не редактировать капчу слишком часто.') }}

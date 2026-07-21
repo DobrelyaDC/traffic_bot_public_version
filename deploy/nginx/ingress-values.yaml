@@ -1,0 +1,24 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: ingress-trafficbot
+  namespace: trafficbot
+  annotations:
+    networking.gke.io/managed-certificates: "trafficbot-cert"
+spec:
+  defaultBackend:
+    service:
+      name: trafficbot-service
+      port:
+        number: 8081
+  rules:
+  - host: traffic.example.com
+    http:
+      paths:
+        - path: /
+          pathType: Prefix
+          backend:
+            service:
+              name: trafficbot-service
+              port:
+                number: 8081

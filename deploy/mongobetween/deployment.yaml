@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mongobetween
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mongobetween
+  template:
+    metadata:
+      labels:
+        app: mongobetween
+    spec:
+      containers:
+      - name: mongobetween
+        image: europe-central2-docker.pkg.dev/PROJECT_ID/postingbot/mongobetween:latest
+        ports:
+        - containerPort: 27017
+        env:
+        - name: MONGOBETWEEN_DB_URL
+          valueFrom:
+            configMapKeyRef:
+              name: postingbot-configmap
+              key: MONGOBETWEEN_DB_URL
+        command: ["mongobetween", "--", ":27017=$(MONGOBETWEEN_DB_URL)"]

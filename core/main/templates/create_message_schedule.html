@@ -1,0 +1,11 @@
+{{ gettext('На') }} {{ date }} {{ gettext('в боте') }} @{{ bot_name }} {% if not has_scheduled_mailings %}{{ gettext('отсутствуют запланированные рассылки. Чтобы посмотреть другие даты воспользуйтесь кнопками ниже.') }}{% else %}{{ gettext('запланировано') }} <b>{{ count_scheduled_mailings }} {% if count_scheduled_mailings == 1 %}{{ gettext('рассылка') }}{% elif count_scheduled_mailings <= 4 %}{{ gettext('рассылки') }}{% else %}{{ gettext('рассылок') }}{% endif %}</b>.
+
+<b>{{ times }}</b>{% endif %}
+
+{{ gettext('Введите новое время для рассылки. Сменить дату размещения можно с помощью кнопок навигации или отправив ее вместе со временем.
+
+⌘ Формат:
+18 01
+18:01 16 8
+18 01 16.8.2020
+18 01 16 8 2020') }}

@@ -1,0 +1,8 @@
+apiVersion: networking.gke.io/v1
+kind: ManagedCertificate
+metadata:
+  name: trafficbot-cert
+  namespace: trafficbot
+spec:
+  domains:
+    - traffic.example.com
